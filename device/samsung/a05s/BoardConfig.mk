@@ -71,8 +71,12 @@ TARGET_RECOVERY_QCOM_RTC_FIX := true
 TARGET_USES_MKE2FS := true
 
 # Segurança e anti-rollback
-PLATFORM_SECURITY_PATCH := 2099-12-31
-VENDOR_SECURITY_PATCH := 2099-12-31
+# Igual ao recovery original da DZK2 (Android 13.0.0, patch 2026-11): com 2099 o chip de segurança
+# poderia "atualizar" as chaves dos dados ao descriptografar, e o Android (patch 2026-11) não abriria mais.
+PLATFORM_SECURITY_PATCH := 2026-11-05
+VENDOR_SECURITY_PATCH := 2026-11-05
+BOOT_SECURITY_PATCH := 2026-11-05
+BOARD_MKBOOTIMG_ARGS += --os_version 13.0.0 --os_patch_level 2026-11-05
 PLATFORM_VERSION := 99.87.36
 PLATFORM_VERSION_LAST_STABLE := $(PLATFORM_VERSION)
 
