@@ -24,9 +24,12 @@ jobs:
             /usr/share/miniconda /usr/local/julia* /opt/az /usr/local/share/chromium /usr/share/kotlinc /usr/local/aws-cli /usr/local/share/vcpkg
           # O resultado da compilação vai para o segundo disco (/mnt), que fica livre
           sudo mkdir -p /mnt/out && sudo chown -R $USER /mnt/out
-          # Memória extra (o servidor tem 16 GB e caía por falta de RAM no fim da compilação)
-          sudo swapoff -a || true
-          sudo fallocate -l 16G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile
+          # Memória extra: o servidor tem 8 GB de RAM e um disco só (73 GB). Swap de 16 GB no disco encheu o disco.
+          # zram (comprimida na própria RAM, sem gastar disco) + 4 GB no disco como reserva.
+          sudo swapoff -a || true; sudo rm -f /mnt/swapfile /swapfile
+          sudo apt-get install -y -qq linux-modules-extra-$(uname -r) >/dev/null 2>&1 || echo "sem modules-extra"
+          sudo modprobe zram num_devices=1 && Z=$(sudo zramctl -f -s 12G -a lz4) && sudo mkswap $Z && sudo swapon -p 100 $Z || echo "sem zram"
+          sudo fallocate -l 6G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 && sudo swapon -p 10 /swapfile2
           free -h
           sudo docker image prune --all --force || true
           sudo apt-get clean
@@ -49,6 +52,7 @@ jobs:
         run: |
           git clone --depth 1 https://gitlab.com/OrangeFox/sync.git ~/sync
           cd ~/sync && ./orangefox_sync.sh --branch 12.1 --path ~/fox
+          rm -rf ~/sync
           df -h /
 
       - name: Colocar a árvore do A05s
@@ -57,6 +61,8 @@ jobs:
           cp -r device/samsung/a05s ~/fox/device/samsung/a05s
 
       - name: Compilar
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           cd ~/fox
           set +e
@@ -69,6 +75,13 @@ jobs:
           rm -f vendor/twrp/build/tools/roomservice.py
           lunch twrp_a05s-eng || exit 1
           grep -q "DZK2" device/samsung/a05s/BoardConfig.mk || { echo "árvore trocada"; exit 1; }
+          # Relatório a cada 3 min no branch orangefox-diag (se o servidor cair, o log normal some)
+          ( mkdir -p ~/diag && cd ~/diag && git init -q -b orangefox-diag
+            while true; do sleep 180
+              { date -u; uptime; free -m; swapon --show; df -h / /mnt; ps -eo rss,comm --sort=-rss | head -8; echo; tail -n 60 ~/build.log; } > diag.txt 2>&1
+              git add -A; git commit -q -m "diag $(date -u +%H:%M)" || true
+              git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" orangefox-diag || true
+            done ) &
           mka -j3 adbd recoveryimage 2>&1 | tee ~/build.log
           exit ${PIPESTATUS[0]}
 
