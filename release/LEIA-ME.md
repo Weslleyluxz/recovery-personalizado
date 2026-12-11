@@ -10,6 +10,5 @@ Primeira coisa no recovery: backup de **EFS** e **Sec_EFS**, e copiar para fora 
 Nunca gravar efs nem bootloader.
 
 ## Versão 2 (branch v2-cripto)
-- `OrangeFox_A05s_v2_cripto.tar.md5`: igual à v1, mais a descriptografia da /data (keymint, gatekeeper, qseecomd e qseecom tirados do vendor da DZK2; keydirectory=/metadata/vold/metadata_encryption).
-- SHA-256 do recovery.img: `0a50f68fd4acebc20007a08b150715437cc1145a13307098d9401144ac541f27`
-- Se não abrir os dados: tirar a senha da tela no Android e tentar de novo; se ainda falhar, usar a v1 e mandar o /tmp/recovery.log.
+- A primeira v2 (sha256 do recovery.img 0a50f68f...) tinha erro: faltavam 4 bibliotecas do VNDK (keymint-V2-ndk, secureclock, sharedsecret, libdmabufheap), o manifesto dizia keymint versão 1 (o certo é 2) e a EFS não era montada para o keymint. Não use.
+- A v2 corrigida sai da próxima compilação (branch orangefox-saida-v2).
