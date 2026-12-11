@@ -2,7 +2,8 @@ LOCAL_PATH := device/samsung/a05s
 
 # Partições dinâmicas (super) e fastbootd não existe na Samsung
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
-PRODUCT_SHIPPING_API_LEVEL := 33
+# 31: o 12.1 do OrangeFox só aceita até o SDK 32 (com 33 o lunch falhava e baixava outra árvore)
+PRODUCT_SHIPPING_API_LEVEL := 31
 
 # Saúde da bateria no recovery
 PRODUCT_PACKAGES += \
