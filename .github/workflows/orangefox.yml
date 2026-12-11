@@ -86,7 +86,7 @@ jobs:
           exit ${PIPESTATUS[0]}
 
       # A cota de artefatos da conta acabou: o resultado vai para o branch orangefox-saida (recovery.img < 100 MB).
-      - name: Enviar o resultado (ou o log) para o branch orangefox-saida
+      - name: Enviar o resultado (ou o log) para o branch orangefox-saida-v2
         if: always()
         run: |
           mkdir -p ~/saida && cd ~/saida
@@ -95,5 +95,5 @@ jobs:
           P=/mnt/out/target/product/a05s
           if [ -f $P/recovery.img ]; then cp $P/recovery.img . ; sha256sum recovery.img > SHA256SUMS; if strings recovery.img | grep -q "5.15.194-android13-8-31192385-abA057MUBSHDZK2"; then echo ok > STATUS; else echo kernel-errado > STATUS; fi; else echo falhou > STATUS; fi
           echo "${GITHUB_SHA} run ${GITHUB_RUN_ID}" > COMMIT
-          git init -q -b orangefox-saida && git add -A && git commit -q -m "OrangeFox A05s: $(cat STATUS) (run ${GITHUB_RUN_ID})"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" orangefox-saida
+          git init -q -b orangefox-saida-v2 && git add -A && git commit -q -m "OrangeFox A05s: $(cat STATUS) (run ${GITHUB_RUN_ID})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" orangefox-saida-v2
