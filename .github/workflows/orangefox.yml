@@ -1,0 +1,73 @@
+# Compila o OrangeFox do Galaxy A05s (SM-A057M) a partir de device/samsung/a05s.
+# Roda quando algo muda em device/ (em qualquer branch) ou manualmente.
+name: OrangeFox A05s
+
+on:
+  push:
+    paths:
+      - "device/**"
+      - ".github/workflows/orangefox.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 340
+    steps:
+      - name: Liberar espaço no disco
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/local/.ghcup "$AGENT_TOOLSDIRECTORY"
+          sudo docker image prune --all --force || true
+          sudo apt-get clean
+          df -h /
+
+      - name: Pegar a árvore do aparelho
+        uses: actions/checkout@v4
+
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq git-core gnupg flex bison build-essential zip curl zlib1g-dev libc6-dev-i386 \
+            x11proto-core-dev libx11-dev lib32z1-dev libgl1-mesa-dev libxml2-utils xsltproc unzip fontconfig \
+            python3 python-is-python3 rsync lz4 bc cpio
+          mkdir -p ~/bin && curl -s https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo && chmod +x ~/bin/repo
+          echo "$HOME/bin" >> $GITHUB_PATH
+          git config --global user.name "a05s-builder"; git config --global user.email "a05s-builder@users.noreply.github.com"
+
+      - name: Baixar o código do OrangeFox 12.1 (mínimo)
+        run: |
+          git clone --depth 1 https://gitlab.com/OrangeFox/sync.git ~/sync
+          cd ~/sync && ./orangefox_sync.sh --branch 12.1 --path ~/fox
+          df -h /
+
+      - name: Colocar a árvore do A05s
+        run: |
+          mkdir -p ~/fox/device/samsung
+          cp -r device/samsung/a05s ~/fox/device/samsung/a05s
+
+      - name: Compilar
+        run: |
+          cd ~/fox
+          set +e
+          source build/envsetup.sh
+          export ALLOW_MISSING_DEPENDENCIES=true
+          export LC_ALL=C
+          source device/samsung/a05s/vendorsetup.sh
+          lunch twrp_a05s-eng && mka adbd recoveryimage 2>&1 | tee ~/build.log
+          exit ${PIPESTATUS[0]}
+
+      # A cota de artefatos da conta acabou: o resultado vai para o branch orangefox-saida (recovery.img < 100 MB).
+      - name: Enviar o resultado (ou o log) para o branch orangefox-saida
+        if: always()
+        run: |
+          mkdir -p ~/saida && cd ~/saida
+          cp ~/build.log . 2>/dev/null || true
+          tail -c 3000000 ~/build.log > build-final.log 2>/dev/null || true; rm -f build.log
+          P=~/fox/out/target/product/a05s
+          if [ -f $P/recovery.img ]; then cp $P/recovery.img . ; sha256sum recovery.img > SHA256SUMS; echo ok > STATUS; else echo falhou > STATUS; fi
+          echo "${GITHUB_SHA} run ${GITHUB_RUN_ID}" > COMMIT
+          git init -q -b orangefox-saida && git add -A && git commit -q -m "OrangeFox A05s: $(cat STATUS) (run ${GITHUB_RUN_ID})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" orangefox-saida
