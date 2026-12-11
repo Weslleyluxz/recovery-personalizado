@@ -24,6 +24,10 @@ jobs:
             /usr/share/miniconda /usr/local/julia* /opt/az /usr/local/share/chromium /usr/share/kotlinc /usr/local/aws-cli /usr/local/share/vcpkg
           # O resultado da compilação vai para o segundo disco (/mnt), que fica livre
           sudo mkdir -p /mnt/out && sudo chown -R $USER /mnt/out
+          # Memória extra (o servidor tem 16 GB e caía por falta de RAM no fim da compilação)
+          sudo swapoff -a || true
+          sudo fallocate -l 16G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile
+          free -h
           sudo docker image prune --all --force || true
           sudo apt-get clean
           df -h / /mnt
@@ -65,7 +69,7 @@ jobs:
           rm -f vendor/twrp/build/tools/roomservice.py
           lunch twrp_a05s-eng || exit 1
           grep -q "DZK2" device/samsung/a05s/BoardConfig.mk || { echo "árvore trocada"; exit 1; }
-          mka adbd recoveryimage 2>&1 | tee ~/build.log
+          mka -j3 adbd recoveryimage 2>&1 | tee ~/build.log
           exit ${PIPESTATUS[0]}
 
       # A cota de artefatos da conta acabou: o resultado vai para o branch orangefox-saida (recovery.img < 100 MB).
