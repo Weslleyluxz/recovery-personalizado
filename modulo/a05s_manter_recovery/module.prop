@@ -1,0 +1,6 @@
+id=a05s_manter_recovery
+name=Manter o recovery (A05s)
+version=1.0
+versionCode=1
+author=weslleyluxz
+description=Impede que o Android da Samsung troque o OrangeFox pelo recovery original a cada inicialização (desliga o install-recovery.sh do vendor). Desinstalar o módulo volta ao normal.
