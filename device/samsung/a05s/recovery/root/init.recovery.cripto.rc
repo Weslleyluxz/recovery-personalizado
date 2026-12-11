@@ -1,0 +1,14 @@
+# Descriptografia da /data no recovery: sobe os serviços do chip de segurança (TrustZone) tirados do vendor da DZK2.
+on fs
+    wait /dev/block/bootdevice
+    mkdir /mnt/vendor/persist 0771 root system
+    mount ext4 /dev/block/bootdevice/by-name/persist /mnt/vendor/persist ro
+
+on boot
+    start vendor.qseecomd
+    start qseecom-service
+    start vendor.keymint-default
+    start vendor.gatekeeper-1-0
+
+on property:crypto.ready=1
+    start vendor.keymint-default

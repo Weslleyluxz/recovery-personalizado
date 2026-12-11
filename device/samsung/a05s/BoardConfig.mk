@@ -124,4 +124,12 @@ TW_LOAD_VENDOR_MODULES_EXCLUDE_GKI := true
 
 # Criptografia: a /data do Android 15 da Samsung (keymint no TrustZone) quase nunca abre em recovery
 # de terceiros. Primeira versão sem descriptografia; dá para tentar depois.
-TW_INCLUDE_CRYPTO := false
+TW_INCLUDE_CRYPTO := true
+TW_INCLUDE_CRYPTO_FBE := true
+TW_INCLUDE_FBE_METADATA_DECRYPT := true
+TW_USE_FSCRYPT_POLICY := 2
+BOARD_USES_QCOM_FBE_DECRYPTION := true
+BOARD_USES_METADATA_PARTITION := true
+TW_PREPARE_DATA_MEDIA_EARLY := true
+# Serviços tirados do vendor da DZK2 (super.img do AP): keymint, gatekeeper, qseecomd, qseecom
+TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += $(TARGET_OUT_SHARED_LIBRARIES)/libion.so

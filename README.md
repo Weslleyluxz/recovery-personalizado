@@ -21,3 +21,9 @@
 2. Odin: AP = `OrangeFox_A05s_recovery.tar.md5`, USERDATA = `vbmeta_DZK2_desligado.tar`. Desmarque "Auto Reboot".
 3. Saia do modo download direto para o recovery (Volume + e Lateral), senão a Samsung troca o recovery pelo original.
 4. Se der errado: grave o `recovery.img` original pelo Odin.
+
+## Versão 2 (branch `v2-cripto`): descriptografia da /data
+Os 4 serviços que conversam com o chip de segurança (keymint, gatekeeper, qseecomd, qseecom) e 20 bibliotecas
+foram tirados da `vendor` da firmware DZK2 (super.img do AP), porque o Android não deixa lê-los sem root.
+Ficam em `recovery/root/vendor`, com `init.recovery.cripto.rc` subindo os serviços e o `TW_INCLUDE_CRYPTO` ligado.
+Ainda não testado no aparelho: se o OrangeFox pedir a senha e não abrir a /data, o log do recovery mostra qual serviço falhou.
