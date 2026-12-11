@@ -8,3 +8,7 @@
 Antes de gravar: bootloader desbloqueado (isso apaga o celular) e vbmeta desligado.
 Primeira coisa no recovery: backup de **EFS** e **Sec_EFS**, e copiar para fora do celular.
 Nunca gravar efs nem bootloader.
+
+## Versão 2 (branch v2-cripto)
+- A primeira v2 (sha256 do recovery.img 0a50f68f...) tinha erro: faltavam 4 bibliotecas do VNDK (keymint-V2-ndk, secureclock, sharedsecret, libdmabufheap), o manifesto dizia keymint versão 1 (o certo é 2) e a EFS não era montada para o keymint. Não use.
+- A v2 corrigida sai da próxima compilação (branch orangefox-saida-v2).

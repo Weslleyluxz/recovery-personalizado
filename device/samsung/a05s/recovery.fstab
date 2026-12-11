@@ -20,7 +20,7 @@
 
 # Dados
 /metadata       ext4    /dev/block/by-name/metadata              flags=display="Metadata";backup=1
-/data           f2fs    /dev/block/by-name/userdata              flags=display="Data";fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized
+/data           f2fs    /dev/block/by-name/userdata              flags=display="Data";fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized;keydirectory=/metadata/vold/metadata_encryption
 /cache          ext4    /dev/block/by-name/cache                 flags=display="Cache";backup=1
 
 # Samsung: IMEI, rede e calibração. SEMPRE faça backup destas antes de mexer em qualquer coisa.
