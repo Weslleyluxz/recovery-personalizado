@@ -8,3 +8,8 @@
 Antes de gravar: bootloader desbloqueado (isso apaga o celular) e vbmeta desligado.
 Primeira coisa no recovery: backup de **EFS** e **Sec_EFS**, e copiar para fora do celular.
 Nunca gravar efs nem bootloader.
+
+## Versão 2 (branch v2-cripto)
+- `OrangeFox_A05s_v2_cripto.tar.md5`: igual à v1, mais a descriptografia da /data (keymint, gatekeeper, qseecomd e qseecom tirados do vendor da DZK2; keydirectory=/metadata/vold/metadata_encryption).
+- SHA-256 do recovery.img: `0a50f68fd4acebc20007a08b150715437cc1145a13307098d9401144ac541f27`
+- Se não abrir os dados: tirar a senha da tela no Android e tentar de novo; se ainda falhar, usar a v1 e mandar o /tmp/recovery.log.
