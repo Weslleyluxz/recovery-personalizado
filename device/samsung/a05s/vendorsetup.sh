@@ -23,6 +23,10 @@ export OF_ENABLE_LPTOOLS=1
 export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
 export OF_FORCE_PREBUILT_KERNEL=1
 export OF_PATCH_AVB20=1
+# v3: não tenta descriptografar a /data ao abrir. A v2 tentava e travou na logo da Samsung;
+# a wiki do OrangeFox: "prevents hanging at the Fox logo or Redmi/Mi logo".
+# A cadeia de criptografia continua no recovery para teste manual (cripto-teste.sh).
+export OF_SKIP_FBE_DECRYPTION=1
 export OF_DEFAULT_KEYMASTER_VERSION=4.1
 export FOX_RECOVERY_SYSTEM_PARTITION="/dev/block/mapper/system"
 export FOX_RECOVERY_VENDOR_PARTITION="/dev/block/mapper/vendor"

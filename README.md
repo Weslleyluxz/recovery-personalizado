@@ -27,3 +27,23 @@ Os 4 serviços que conversam com o chip de segurança (keymint, gatekeeper, qsee
 foram tirados da `vendor` da firmware DZK2 (super.img do AP), porque o Android não deixa lê-los sem root.
 Ficam em `recovery/root/vendor`, com `init.recovery.cripto.rc` subindo os serviços e o `TW_INCLUDE_CRYPTO` ligado.
 Ainda não testado no aparelho: se o OrangeFox pedir a senha e não abrir a /data, o log do recovery mostra qual serviço falhou.
+
+## Versão 3 (branch `v3`): abrir com certeza primeiro
+A v2 foi gravada no aparelho e **travou na logo da Samsung** (o recovery nem desenhou a tela). A wiki do
+OrangeFox liga esse sintoma à descriptografia ("stuck on the logo (indicating a decryption problem)").
+Mudanças da v3 em relação à v2:
+- `OF_SKIP_FBE_DECRYPTION=1`: o OrangeFox não tenta abrir a /data ao ligar.
+- Os serviços do TrustZone (qseecomd, qseecom, keymint, gatekeeper) ficam no recovery, mas `disabled`:
+  só sobem com `cripto-teste.sh` (adb shell ou terminal do OrangeFox), que mostra se cada um subiu, se o
+  keymint registrou e o que o kernel e o logcat disseram. Relatório em `/tmp/cripto-teste.log`.
+- O `keymint-service.rc` não escreve mais na `efs` (as linhas de `mkdir`/`restorecon`/`chown` em
+  `/mnt/vendor/efs/DAK` saíram). `persist` e `efs` só são montadas, somente leitura, durante o teste.
+- `super` com os valores reais do aparelho (lpdump): 9017753600 bytes, grupo `qti_dynamic_partitions`.
+- Saída da compilação no branch `orangefox-saida-v3`.
+
+Depois que a v3 abrir: rodar `cripto-teste.sh`. Se a cadeia subir inteira, a v4 tira o
+`OF_SKIP_FBE_DECRYPTION`; se não, o relatório mostra qual serviço falhou.
+
+**Atenção ao testar:** grave pelo Odin com "Auto Reboot" desmarcado e entre direto no recovery. Tenha o
+`recovery.img` original da DZK2 num `.tar` no PC: se travar, o celular insiste em voltar para o recovery e
+só sai gravando o original pelo modo Download.

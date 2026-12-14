@@ -2,11 +2,9 @@
 # All Rights Reserved.
 # Confidential and Proprietary - Qualcomm Technologies, Inc.
 
-on init
-    start vendor.qseecomd
-
 service vendor.qseecomd /vendor/bin/qseecomd
     seclabel u:r:recovery:s0
+    disabled
     socket notify-topology stream 660 system drmrpc
     class core
     user root

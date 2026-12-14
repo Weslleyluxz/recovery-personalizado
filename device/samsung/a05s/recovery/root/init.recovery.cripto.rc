@@ -1,17 +1,20 @@
-# Descriptografia da /data no recovery: sobe os serviços do chip de segurança (TrustZone) tirados do vendor da DZK2.
-on fs
-    wait /dev/block/bootdevice
+# v3: os serviços do chip de segurança (TrustZone) tirados do vendor da DZK2 NÃO sobem sozinhos.
+# A v2 subia tudo na inicialização e tentava descriptografar a /data: travou na logo da Samsung.
+# Para testar a cadeia (qseecomd -> qseecom -> keymint -> gatekeeper) com o recovery já aberto:
+#   adb shell cripto-teste.sh      (ou no terminal do OrangeFox)
+# persist e efs são montadas SOMENTE LEITURA: a efs guarda o IMEI e nunca pode ser gravada.
+on property:cripto.teste=1
     mkdir /mnt/vendor/persist 0771 root system
-    mount ext4 /dev/block/bootdevice/by-name/persist /mnt/vendor/persist ro
-    # O keymint da Samsung lê a chave de atestação em /mnt/vendor/efs/DAK: EFS só leitura, nunca gravar
+    mount ext4 /dev/block/by-name/persist /mnt/vendor/persist ro
     mkdir /mnt/vendor/efs 0771 radio system
-    mount ext4 /dev/block/bootdevice/by-name/efs /mnt/vendor/efs ro
-
-on boot
+    mount ext4 /dev/block/by-name/efs /mnt/vendor/efs ro
     start vendor.qseecomd
     start qseecom-service
     start vendor.keymint-default
     start vendor.gatekeeper-1-0
 
-on property:crypto.ready=1
-    start vendor.keymint-default
+on property:cripto.teste=0
+    stop vendor.gatekeeper-1-0
+    stop vendor.keymint-default
+    stop qseecom-service
+    stop vendor.qseecomd

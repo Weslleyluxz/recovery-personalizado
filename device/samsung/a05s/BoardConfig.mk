@@ -57,12 +57,13 @@ TARGET_USERIMAGES_USE_EXT4 := true
 TARGET_USERIMAGES_USE_F2FS := true
 BOARD_USES_METADATA_PARTITION := true
 
-# Partições dinâmicas (super). Tamanho tirado das propriedades da firmware.
-BOARD_SUPER_PARTITION_SIZE := 9126805504
-BOARD_SUPER_PARTITION_GROUPS := samsung_dynamic_partitions
-BOARD_SAMSUNG_DYNAMIC_PARTITIONS_SIZE := 9122611200
+# Partições dinâmicas (super). Valores lidos no aparelho com lpdump (DZK2): super de 9017753600 bytes,
+# grupo qti_dynamic_partitions com máximo de 9013559296 (o resto é a área de metadados).
+BOARD_SUPER_PARTITION_SIZE := 9017753600
+BOARD_SUPER_PARTITION_GROUPS := qti_dynamic_partitions
+BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 9013559296
 # system_dlkm fica só no fstab: o 12.1 não aceita esse nome aqui
-BOARD_SAMSUNG_DYNAMIC_PARTITIONS_PARTITION_LIST := system vendor product system_ext odm vendor_dlkm
+BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := system vendor product system_ext odm vendor_dlkm
 
 # Recovery
 TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/recovery.fstab
@@ -126,8 +127,9 @@ TWRP_INCLUDE_LOGCAT := true
 TW_LOAD_VENDOR_MODULES := "lct_tp.ko cmd.ko tp_info.ko mbhc_dlkm.ko hx83112f.ko"
 TW_LOAD_VENDOR_MODULES_EXCLUDE_GKI := true
 
-# Criptografia: a /data do Android 15 da Samsung (keymint no TrustZone) quase nunca abre em recovery
-# de terceiros. Primeira versão sem descriptografia; dá para tentar depois.
+# Criptografia. v3: o código de descriptografia fica no recovery, mas o OrangeFox não tenta abrir a /data
+# ao ligar (OF_SKIP_FBE_DECRYPTION=1 no vendorsetup.sh) e os serviços do TrustZone só sobem com cripto-teste.sh.
+# A v2 tentava ao ligar e travou na logo da Samsung.
 TW_INCLUDE_CRYPTO := true
 TW_INCLUDE_CRYPTO_FBE := true
 TW_INCLUDE_FBE_METADATA_DECRYPT := true
