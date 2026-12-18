@@ -48,10 +48,10 @@ jobs:
           echo "$HOME/bin" >> $GITHUB_PATH
           git config --global user.name "a05s-builder"; git config --global user.email "a05s-builder@users.noreply.github.com"
 
-      - name: Baixar o código do OrangeFox 12.1 (mínimo)
+      - name: Baixar o código do OrangeFox 14.1 (mínimo)
         run: |
           git clone --depth 1 https://gitlab.com/OrangeFox/sync.git ~/sync
-          cd ~/sync && ./orangefox_sync.sh --branch 12.1 --path ~/fox
+          cd ~/sync && ./orangefox_sync.sh --branch 14.1 --path ~/fox
           rm -rf ~/sync
           df -h /
 
@@ -73,7 +73,8 @@ jobs:
           source device/samsung/a05s/vendorsetup.sh
           # Sem o roomservice: se o lunch falhar, ele baixaria outra árvore do a05s por cima da nossa.
           rm -f vendor/twrp/build/tools/roomservice.py
-          lunch twrp_a05s-eng || exit 1
+          # Android 14 pede o nome da versão no lunch (ap2a); tenta as formas conhecidas
+          lunch twrp_a05s-ap2a-eng || lunch twrp_a05s-trunk_staging-eng || lunch twrp_a05s-eng || exit 1
           grep -q "DZK2" device/samsung/a05s/BoardConfig.mk || { echo "árvore trocada"; exit 1; }
           # Relatório a cada 3 min no branch orangefox-diag (se o servidor cair, o log normal some)
           ( mkdir -p ~/diag && cd ~/diag && git init -q -b orangefox-diag

@@ -290,8 +290,3 @@ msm-mmrm.ko
 hdcp_qseecom_dlkm.ko
 qseecom_dlkm.ko
 smcinvoke_dlkm.ko
-lct_tp.ko
-cmd.ko
-tp_info.ko
-mbhc_dlkm.ko
-hx83112f.ko

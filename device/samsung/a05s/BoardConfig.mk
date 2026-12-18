@@ -32,7 +32,8 @@ BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_RAMDISK_OFFSET := 0x02000000
 BOARD_KERNEL_TAGS_OFFSET := 0x01e00000
-BOARD_KERNEL_CMDLINE := video=vfb:640x400,bpp=32,memsize=3072000 firmware_class.path=/vendor/firmware_mnt/image printk.devkmsg=on bootconfig androidboot.hardware=qcom androidboot.memcg=1 androidboot.load_modules_parallel=true androidboot.usbcontroller=4e00000.dwc3 loop.max_part=7
+# v4: sem o video=vfb (framebuffer virtual da Samsung). A v3 pode ter desenhado nele em vez da tela real.
+BOARD_KERNEL_CMDLINE := firmware_class.path=/vendor/firmware_mnt/image printk.devkmsg=on bootconfig androidboot.hardware=qcom androidboot.memcg=1 androidboot.load_modules_parallel=true androidboot.usbcontroller=4e00000.dwc3 loop.max_part=7
 BOARD_KERNEL_IMAGE_NAME := Image
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/kernel
 TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilt/dtb.img
@@ -62,7 +63,7 @@ BOARD_USES_METADATA_PARTITION := true
 BOARD_SUPER_PARTITION_SIZE := 9017753600
 BOARD_SUPER_PARTITION_GROUPS := qti_dynamic_partitions
 BOARD_QTI_DYNAMIC_PARTITIONS_SIZE := 9013559296
-# system_dlkm fica só no fstab: o 12.1 não aceita esse nome aqui
+# system_dlkm fica só no fstab (como na v3)
 BOARD_QTI_DYNAMIC_PARTITIONS_PARTITION_LIST := system vendor product system_ext odm vendor_dlkm
 
 # Recovery
@@ -122,10 +123,9 @@ RECOVERY_SDCARD_ON_DATA := true
 TARGET_USES_LOGD := true
 TWRP_INCLUDE_LOGCAT := true
 
-# Módulos: o recovery original já carrega 292 (incluindo o vídeo) pelo modules.load.recovery;
-# os 5 do toque Himax (hx83112f e dependências) foram acrescentados no fim da lista.
-TW_LOAD_VENDOR_MODULES := "lct_tp.ko cmd.ko tp_info.ko mbhc_dlkm.ko hx83112f.ko"
-TW_LOAD_VENDOR_MODULES_EXCLUDE_GKI := true
+# v4: modules.load.recovery idêntico ao do recovery original (292 módulos).
+# O toque Himax (hx83112f + 4 dependências) é carregado DEPOIS da interface, em segundo plano,
+# pelo tp-load.sh (init.recovery.samsung.rc): se ele travar, a tela e o ADB já estão no ar.
 
 # Criptografia. v3: o código de descriptografia fica no recovery, mas o OrangeFox não tenta abrir a /data
 # ao ligar (OF_SKIP_FBE_DECRYPTION=1 no vendorsetup.sh) e os serviços do TrustZone só sobem com cripto-teste.sh.
@@ -138,4 +138,3 @@ BOARD_USES_QCOM_FBE_DECRYPTION := true
 BOARD_USES_METADATA_PARTITION := true
 TW_PREPARE_DATA_MEDIA_EARLY := true
 # Serviços tirados do vendor da DZK2 (super.img do AP): keymint, gatekeeper, qseecomd, qseecom
-TW_RECOVERY_ADDITIONAL_RELINK_LIBRARY_FILES += $(TARGET_OUT_SHARED_LIBRARIES)/libion.so
