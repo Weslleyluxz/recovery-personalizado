@@ -29,7 +29,10 @@ jobs:
           sudo swapoff -a || true; sudo rm -f /mnt/swapfile /swapfile
           sudo apt-get install -y -qq linux-modules-extra-$(uname -r) >/dev/null 2>&1 || echo "sem modules-extra"
           sudo modprobe zram num_devices=1 && Z=$(sudo zramctl -f -s 12G -a lz4) && sudo mkswap $Z && sudo swapon -p 100 $Z || echo "sem zram"
-          sudo fallocate -l 6G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 && sudo swapon -p 10 /swapfile2
+          # v4 (base 14.1): o soong_build chega a ~14 GB; com 16 GB de RAM e 6 GB de swap o servidor caiu.
+          # 20 GB de swap no disco (que agora tem ~146 GB) + swappiness alto.
+          sudo fallocate -l 20G /swapfile2 && sudo chmod 600 /swapfile2 && sudo mkswap /swapfile2 && sudo swapon -p 10 /swapfile2
+          sudo sysctl -w vm.swappiness=100 vm.vfs_cache_pressure=200 || true
           free -h
           sudo docker image prune --all --force || true
           sudo apt-get clean
@@ -83,6 +86,8 @@ jobs:
               git add -A; git commit -q -m "diag $(date -u +%H:%M)" || true
               git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" orangefox-diag || true
             done ) &
+          # Protege o agente do GitHub do OOM killer (se ele morre, o servidor desliga e não sobra nem o log)
+          for p in $(pgrep -f Runner.Listener) $(pgrep -f Runner.Worker); do echo -1000 | sudo tee /proc/$p/oom_score_adj >/dev/null; done
           mka -j3 adbd recoveryimage 2>&1 | tee ~/build.log
           exit ${PIPESTATUS[0]}
 
