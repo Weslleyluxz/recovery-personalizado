@@ -1,80 +1,80 @@
-Sat Dec 19 12:38:57 UTC 2026
- 12:38:57 up 28 min,  0 users,  load average: 3.92, 3.14, 2.27
+Sat Dec 19 12:41:58 UTC 2026
+ 12:41:58 up 31 min,  0 users,  load average: 4.58, 3.76, 2.66
                total        used        free      shared  buff/cache   available
-Mem:           15988        5798        3180          16        7009        9827
-Swap:          32767         219       32548
+Mem:           15988        5210        3000          17        7777       10413
+Swap:          32767         216       32551
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 219.6M  100
+/dev/zram0 partition  12G 216.3M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  125G   21G  86% /
-/dev/root       146G  125G   21G  86% /
+/dev/root       146G  125G   21G  87% /
+/dev/root       146G  125G   21G  87% /
   RSS COMMAND
-4229996 ninja
-799176 rustc
-100284 provjobd2564149
-52848 Runner.Worker
-46556 clang.real
-44016 multipathd
-43164 Runner.Listener
+4231756 ninja
+131912 clang++.real
+100268 provjobd2564149
+89996 clang++.real
+77324 clang++.real
+53900 Runner.Worker
+48148 Runner.Listener
 
-[  7% 2228/29106] //external/boringssl:libcrypto clang src/crypto/trust_token/trust_token.c (priority: 47)
-[  7% 2229/29106] //external/boringssl:libcrypto clang src/crypto/trust_token/voprf.c (priority: 47)
-[  7% 2230/29106] //external/boringssl:libcrypto clang src/crypto/x509/a_digest.c (priority: 47)
-[  7% 2231/29106] //external/boringssl:libcrypto clang src/crypto/x509/a_sign.c (priority: 47)
-[  7% 2232/29106] //external/boringssl:libcrypto clang src/crypto/x509/a_verify.c (priority: 47)
-[  7% 2233/29106] //external/boringssl:libcrypto clang src/crypto/x509/algorithm.c (priority: 47)
-[  7% 2234/29106] //external/boringssl:libcrypto clang src/crypto/x509/asn1_gen.c (priority: 47)
-[  7% 2235/29106] //external/boringssl:libcrypto clang src/crypto/x509/by_dir.c (priority: 47)
-[  7% 2236/29106] //prebuilts/rust:libcore.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/core/src/lib.rs [arm] (priority: 47)
-[  7% 2237/29106] //external/boringssl:libcrypto clang src/crypto/x509/i2d_pr.c (priority: 47)
-[  7% 2238/29106] //external/boringssl:libcrypto clang src/crypto/x509/by_file.c (priority: 47)
-[  7% 2239/29106] //external/boringssl:libcrypto clang src/crypto/x509/name_print.c (priority: 47)
-[  7% 2240/29106] //external/boringssl:libcrypto clang src/crypto/x509/rsa_pss.c (priority: 47)
-[  7% 2241/29106] //external/boringssl:libcrypto clang src/crypto/x509/policy.c (priority: 47)
-[  7% 2242/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_crl.c (priority: 47)
-[  7% 2243/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_x509.c (priority: 47)
-[  7% 2244/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_req.c (priority: 47)
-[  7% 2245/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_x509a.c (priority: 47)
-[  7% 2246/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_akey.c (priority: 47)
-[  7% 2247/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_alt.c (priority: 47)
-[  7% 2248/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_akeya.c (priority: 47)
-[  7% 2249/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_bcons.c (priority: 47)
-[  7% 2250/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_bitst.c (priority: 47)
-[  7% 2251/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_conf.c (priority: 47)
-[  7% 2252/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_cpols.c (priority: 47)
-[  7% 2253/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_enum.c (priority: 47)
-[  7% 2254/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_crld.c (priority: 47)
-[  7% 2255/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_genn.c (priority: 47)
-[  7% 2256/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_extku.c (priority: 47)
-[  7% 2257/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_ia5.c (priority: 47)
-[  7% 2258/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_info.c (priority: 47)
-[  7% 2259/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_int.c (priority: 47)
-[  7% 2260/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_lib.c (priority: 47)
-[  7% 2261/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_ocsp.c (priority: 47)
-[  7% 2262/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_ncons.c (priority: 47)
-[  7% 2263/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_pcons.c (priority: 47)
-[  7% 2264/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_pmaps.c (priority: 47)
-[  7% 2265/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_prn.c (priority: 47)
-[  7% 2266/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_skey.c (priority: 47)
-[  7% 2267/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_purp.c (priority: 47)
-[  7% 2268/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509.c (priority: 47)
-[  7% 2269/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_att.c (priority: 47)
-[  7% 2270/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_cmp.c (priority: 47)
-[  7% 2271/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_utl.c (priority: 47)
-[  7% 2272/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_def.c (priority: 47)
-[  7% 2273/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_d2.c (priority: 47)
-[  7% 2274/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_ext.c (priority: 47)
-[  7% 2275/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_obj.c (priority: 47)
-[  7% 2276/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_lu.c (priority: 47)
-[  7% 2277/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_set.c (priority: 47)
-[  7% 2278/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_req.c (priority: 47)
-[  7% 2279/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_txt.c (priority: 47)
-[  7% 2280/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_trs.c (priority: 47)
-[  7% 2281/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_v3.c (priority: 47)
-[  7% 2282/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_vpm.c (priority: 47)
-[  7% 2283/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_vfy.c (priority: 47)
-[  7% 2284/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509cset.c (priority: 47)
-[  7% 2285/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509name.c (priority: 47)
-[  7% 2286/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509rset.c (priority: 47)
-[  7% 2287/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509spki.c (priority: 47)
+[ 12% 3623/29106] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so [arm] (priority: 36)
+[ 12% 3624/29106]  (priority: 35)
+[ 12% 3625/29106]  (priority: 35)
+[ 12% 3626/29106] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 strip android.hardware.keymaster@3.0.so (priority: 35)
+[ 12% 3627/29106] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk strip android.hardware.security.secureclock-V1-ndk.so (priority: 35)
+[ 12% 3628/29106]  (priority: 35)
+[ 12% 3629/29106]  (priority: 35)
+[ 12% 3630/29106] //bionic/linker:ld-android clang++ ld_android.cpp (priority: 35)
+[ 12% 3631/29106] //system/libbase:libbase link libbase.so (priority: 35)
+[ 12% 3632/29106] //frameworks/native/libs/binder:libbinder gen aidl [arm] (priority: 35)
+[ 12% 3633/29106] //external/boringssl:libcrypto inject crypto hash [arm] (priority: 35)
+[ 12% 3634/29106] //bionic/libdl:libdl_android clang stub.c (priority: 35)
+[ 12% 3635/29106] //external/libcxx:libc++ link libc++.so (priority: 35)
+[ 12% 3636/29106] //system/apex/libs/libapexsupport:libapexsupport.ffi rustc src/lib.rs [arm] (priority: 36)
+[ 12% 3637/29106] //system/logging/liblog:liblog clang stub.c (priority: 35)
+[ 12% 3638/29106] //system/keymaster:libkeymaster_portable strip libkeymaster_portable.so (priority: 35)
+[ 12% 3639/29106] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 generate toc android.hardware.keymaster@3.0.so (priority: 34)
+[ 12% 3640/29106] //system/apex/libs/libapexsupport:libapexsupport link libapexsupport.so [arm] (priority: 35)
+[ 12% 3641/29106] //system/core/libutils:libutils link libutils.so [arm] (priority: 35)
+[ 12% 3642/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Algorithm.cpp (priority: 34)
+[ 12% 3643/29106] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/types.cpp (priority: 34)
+[ 12% 3644/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp (priority: 34)
+[ 12% 3645/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/BlockMode.cpp (priority: 34)
+[ 12% 3646/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/BeginResult.cpp (priority: 34)
+[ 12% 3647/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Digest.cpp (priority: 34)
+[ 12% 3648/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/EcCurve.cpp (priority: 34)
+[ 12% 3649/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp (priority: 34)
+[ 12% 3650/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Certificate.cpp (priority: 34)
+[ 12% 3651/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp (priority: 34)
+[ 12% 3652/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp (priority: 34)
+[ 12% 3653/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp (priority: 34)
+[ 12% 3654/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp (priority: 34)
+[ 12% 3655/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp (priority: 34)
+[ 12% 3656/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp (priority: 34)
+[ 12% 3657/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp (priority: 34)
+[ 12% 3658/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp (priority: 34)
+[ 12% 3659/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp (priority: 34)
+[ 12% 3660/29106] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/KeymasterDeviceAll.cpp (priority: 34)
+[ 12% 3661/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp (priority: 34)
+[ 12% 3662/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp (priority: 34)
+[ 12% 3663/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp (priority: 34)
+[ 12% 3664/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Tag.cpp (priority: 34)
+[ 12% 3665/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/TagType.cpp (priority: 34)
+[ 12% 3666/29106] create /mnt/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-ndk-source/gen/timestamp (priority: 34)
+[ 12% 3667/29106] AIDL CHECK API: /mnt/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-api/dump against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/current (priority: 34)
+[ 12% 3668/29106] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/1 files have not been modified (priority: 34)
+[ 12% 3669/29106] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 files have not been modified (priority: 34)
+[ 12% 3670/29106] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/1 (priority: 34)
+[ 12% 3671/29106] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 files have not been modified (priority: 34)
+[ 12% 3672/29106] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 (priority: 34)
+[ 12% 3673/29106] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/current against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 (priority: 34)
+[ 12% 3674/29106]  (priority: 34)
+[ 12% 3675/29106] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk generate toc android.hardware.security.secureclock-V1-ndk.so (priority: 34)
+[ 12% 3676/29106] create /mnt/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-ndk-source/gen/timestamp (priority: 34)
+[ 12% 3677/29106] AIDL CHECK API: /mnt/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current (priority: 34)
+[ 12% 3678/29106] Verify hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1 files have not been modified (priority: 34)
+[ 12% 3679/29106] AIDL CHECK API: hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1 (priority: 34)
+[ 12% 3680/29106]  (priority: 34)
+[ 12% 3681/29106] //external/rust/crates/clang-sys:copy_clang-sys_build_out raw genrule.sbox.textproto (priority: 34)
+[ 12% 3682/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp (priority: 34)
