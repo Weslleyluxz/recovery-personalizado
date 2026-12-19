@@ -1,80 +1,80 @@
-Sat Dec 19 12:57:05 UTC 2026
- 12:57:05 up 46 min,  0 users,  load average: 3.66, 3.95, 3.65
+Sat Dec 19 13:00:07 UTC 2026
+ 13:00:07 up 49 min,  0 users,  load average: 3.40, 3.66, 3.58
                total        used        free      shared  buff/cache   available
-Mem:           15988        5154        1819          25        9014       10461
-Swap:          32767         194       32573
+Mem:           15988        5310        1373          25        9304       10305
+Swap:          32767         193       32574
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 194.1M  100
+/dev/zram0 partition  12G 193.8M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  127G   19G  88% /
 /dev/root       146G  127G   19G  88% /
   RSS COMMAND
-4240448 ninja
-119408 clang++.real
-101452 provjobd2564149
-96488 clang++.real
-94116 clang++.real
-88932 soong_ui
-68976 Runner.Worker
+4242040 ninja
+216320 clang++.real
+175808 clang++.real
+158740 clang++.real
+101824 provjobd2564149
+90244 soong_ui
+69092 Runner.Worker
 
-[ 43% 12749/29106] //external/icu/icu4c/source/i18n:libicui18n clang++ zonemeta.cpp (priority: 17)
-[ 43% 12750/29106] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp (priority: 17)
-[ 43% 12751/29106] //external/jsoncpp:libjsoncpp strip libjsoncpp.so (priority: 17)
-[ 43% 12752/29106] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp (priority: 17)
-[ 43% 12753/29106] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp (priority: 17)
-[ 43% 12754/29106] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support link libkeymaster4_1support.so [arm] (priority: 17)
-[ 43% 12755/29106] //system/extras/libjsonpb/parse:libjsonpbparse clang++ jsonpb.cpp (priority: 17)
-[ 43% 12756/29106] //system/keymaster:libkeymint link libkeymint.so [arm] (priority: 17)
-[ 43% 12757/29106] //system/security/keystore2/aaid:libkeystore2_aaid-rust rustc lib.rs (priority: 17)
-[ 43% 12758/29106] //system/security/keystore2/apc_compat:libkeystore2_apc_compat-rust rustc apc_compat.rs (priority: 17)
-[ 43% 12759/29106] //system/security/keystore2/src/crypto:libkeystore2_crypto link libkeystore2_crypto.so [arm] (priority: 17)
-[ 43% 12760/29106] //system/security/keystore2:libkeystore2_flags_rust rustc src/lib.rs (priority: 17)
-[ 43% 12761/29106] //system/security/keystore2/src/hal_instance_names:libkeystore2_hal_names_rust rustc lib.rs (priority: 17)
-[ 43% 12762/29106] //system/security/keystore2/src/km_compat:libkeystore2_km_compat rustc lib.rs (priority: 17)
-[ 43% 12763/29106] //system/security/keystore2/src/crypto:libkeystore2_crypto_rust rustc lib.rs (priority: 17)
-[ 43% 12764/29106] //system/vold:libkeystoreinfo link libkeystoreinfo.so (priority: 17)
-[ 43% 12765/29106] //system/core/libkeyutils:libkeyutils link libkeyutils.so (priority: 17)
-[ 43% 12766/29106] //system/logging/liblog:liblog clang stub.c [arm] (priority: 17)
-[ 43% 12767/29106] //system/logging/rust:liblog_event_list rustc liblog_event_list.rs (priority: 17)
-[ 43% 12768/29106] //system/security/keystore2/selinux:libkeystore2_selinux rustc src/lib.rs (priority: 17)
-[ 43% 12769/29106] //system/logging/logwrapper:liblogwrap strip liblogwrap.so [arm] (priority: 17)
-[ 43% 12770/29106] //system/core/fs_mgr/liblp:liblp strip liblp.so [arm] (priority: 17)
-[ 43% 12771/29106] //system/core/fs_mgr/liblp:liblp strip liblp.so (priority: 17)
-[ 43% 12772/29106] //system/logging/logwrapper:liblogwrap clang++ logwrap.cpp (priority: 17)
-[ 43% 12773/29106] //hardware/interfaces/security/keymint/support:libkeymint_support link libkeymint_support.so [arm] (priority: 17)
-[ 43% 12774/29106] //external/lz4/lib:liblz4 clang lz4frame.c (priority: 17)
-[ 43% 12775/29106] //external/lz4/lib:liblz4 clang xxhash.c (priority: 17)
-[ 43% 12776/29106] //external/lz4/lib:liblz4 clang lz4hc.c (priority: 17)
-[ 43% 12777/29106] //external/lz4/lib:liblz4 clang lz4.c (priority: 17)
-[ 43% 12778/29106] //external/lz4/lib:liblz4 clang lz4frame.c (priority: 17)
-[ 43% 12779/29106] //external/lz4/lib:liblz4 clang xxhash.c (priority: 17)
-[ 43% 12780/29106] //external/lzma/C:liblzma link liblzma.so (priority: 17)
-[ 43% 12781/29106] //external/lzma/C:liblzma link liblzma.so [arm] (priority: 17)
-[ 43% 12782/29106] //external/lzma/C:liblzma strip liblzma.so (priority: 17)
-[ 43% 12783/29106] //external/minijail:libminijail_gen_constants_obj clang gen_constants.c (priority: 17)
-[ 43% 12784/29106] //external/minijail:libminijail_gen_constants_obj clang gen_constants.c [arm] (priority: 17)
-[ 43% 12785/29106] //external/minijail:libminijail_gen_syscall_obj clang gen_syscalls.c (priority: 17)
-[ 43% 12786/29106] //external/minijail:libminijail_gen_syscall_obj clang gen_syscalls.c [arm] (priority: 17)
-[ 43% 12787/29106] //external/lz4/lib:liblz4 clang lz4.c (priority: 17)
-[ 43% 12788/29106] //bootable/recovery/otautil:libotautil static link libotautil.a (priority: 17)
-[ 43% 12789/29106] //external/pcre:libpcre2 generate toc libpcre2.so [linux_glibc] (priority: 17)
-[ 43% 12790/29106] //external/libpng:libpng generate toc libpng.so (priority: 17)
-[ 43% 12791/29106] //external/modp_b64:libmodpb64 clang++ modp_b64.cc [arm] (priority: 17)
-[ 43% 12792/29106] //external/libpng:libpng link libpng.so [arm] (priority: 17)
-[ 43% 12793/29106] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp [linux_glibc] (priority: 17)
-[ 43% 12794/29106] //external/lz4/lib:liblz4 clang lz4hc.c (priority: 17)
-[ 43% 12795/29106] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp [linux_glibc] (priority: 17)
-[ 43% 12796/29106] //system/libprocinfo:libprocinfo clang++ process.cpp (priority: 17)
-[ 43% 12797/29106] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full.so (priority: 17)
-[ 43% 12798/29106] //external/protobuf:libprotobuf-cpp-lite strip libprotobuf-cpp-lite.so (priority: 17)
-[ 43% 12799/29106] //external/protobuf:libprotobuf-cpp-lite generate toc libprotobuf-cpp-lite.so (priority: 17)
-[ 43% 12800/29106] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp [linux_glibc] (priority: 17)
-[ 43% 12801/29106] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp [linux_glibc] (priority: 17)
-[ 43% 12802/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc [linux_glibc] (priority: 17)
-[ 43% 12803/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc [linux_glibc] (priority: 17)
-[ 43% 12804/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc [linux_glibc] (priority: 17)
-[ 43% 12805/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc [linux_glibc] (priority: 17)
-[ 43% 12806/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_enum_util.cc [linux_glibc] (priority: 17)
-[ 44% 12807/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_util.cc [linux_glibc] (priority: 17)
-[ 44% 12808/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_tctable_lite.cc [linux_glibc] (priority: 17)
+[ 47% 13915/29106] //system/core/fs_mgr/libsnapshot:libsnapshot clang++ snapshot.cpp (priority: 16)
+[ 47% 13916/29106] //system/core/libsysutils:libsysutils strip libsysutils.so (priority: 16)
+[ 47% 13917/29106] //system/core/libsysutils:libsysutils clang++ src/FrameworkListener.cpp [arm] (priority: 16)
+[ 47% 13918/29106] //system/core/libsysutils:libsysutils clang++ src/NetlinkListener.cpp [arm] (priority: 16)
+[ 47% 13919/29106] //system/core/libsysutils:libsysutils clang++ src/FrameworkCommand.cpp [arm] (priority: 16)
+[ 47% 13920/29106] //system/core/libsysutils:libsysutils clang++ src/NetlinkEvent.cpp [arm] (priority: 16)
+[ 47% 13921/29106] //system/core/libsysutils:libsysutils clang++ src/SocketListener.cpp [arm] (priority: 16)
+[ 47% 13922/29106] //external/tinyxml2:libtinyxml2 strip libtinyxml2.so (priority: 16)
+[ 47% 13923/29106] //system/core/libsysutils:libsysutils clang++ src/SocketClient.cpp [arm] (priority: 16)
+[ 47% 13924/29106] //external/tinyxml2:libtinyxml2 link libtinyxml2.so [linux_glibc] (priority: 16)
+[ 47% 13925/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ asn1_decoder.cpp (priority: 16)
+[ 47% 13926/29106] //system/core/libsysutils:libsysutils clang++ src/ServiceManager.cpp [arm] (priority: 16)
+[ 47% 13927/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ installcommand.cpp (priority: 16)
+[ 47% 13928/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ adb_install.cpp (priority: 16)
+[ 47% 13929/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ tw_atomic.cpp (priority: 16)
+[ 47% 13930/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ package.cpp (priority: 16)
+[ 47% 13931/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ install.cpp (priority: 16)
+[ 47% 13932/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ verifier.cpp (priority: 16)
+[ 47% 13933/29106] //bootable/recovery/twrpinstall:libtwrpinstall clang++ twinstall.cpp (priority: 16)
+[ 47% 13934/29106] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp (priority: 16)
+[ 47% 13935/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp (priority: 16)
+[ 47% 13936/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp (priority: 16)
+[ 47% 13937/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp (priority: 16)
+[ 47% 13938/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp (priority: 16)
+[ 47% 13939/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp (priority: 16)
+[ 47% 13940/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp (priority: 16)
+[ 47% 13941/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp (priority: 16)
+[ 47% 13942/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp (priority: 16)
+[ 47% 13943/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp (priority: 16)
+[ 47% 13944/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp (priority: 16)
+[ 47% 13945/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp (priority: 16)
+[ 47% 13946/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp (priority: 16)
+[ 47% 13947/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp (priority: 16)
+[ 47% 13948/29106] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp (priority: 16)
+[ 47% 13949/29106] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp (priority: 16)
+[ 47% 13950/29106] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp (priority: 16)
+[ 47% 13951/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp (priority: 16)
+[ 47% 13952/29106] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp (priority: 16)
+[ 47% 13953/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp (priority: 16)
+[ 47% 13954/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp (priority: 16)
+[ 47% 13955/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp (priority: 16)
+[ 47% 13956/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp (priority: 16)
+[ 47% 13957/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp (priority: 16)
+[ 47% 13958/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp (priority: 16)
+[ 47% 13959/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp (priority: 16)
+[ 47% 13960/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp (priority: 16)
+[ 47% 13961/29106] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp (priority: 16)
+[ 47% 13962/29106] //system/core/libusbhost:libusbhost strip libusbhost.so (priority: 16)
+[ 47% 13963/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp (priority: 16)
+[ 47% 13964/29106] //system/core/libusbhost:libusbhost clang usbhost.c [arm] (priority: 16)
+[ 47% 13965/29106] //system/core/libusbhost:libusbhost clang++ usbhost_jni.cpp [arm] (priority: 16)
+[ 47% 13966/29106] //system/core/libutils:libutils header-abi-linker libutils.so.lsdump (priority: 16)
+[ 47% 13967/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp (priority: 16)
+[ 47% 13968/29106] //system/core/libvendorsupport:libvendorsupport clang version_props.c (priority: 16)
+[ 47% 13969/29106] //system/vold:libvold clang++ AppFuseUtil.cpp (priority: 16)
+[ 47% 13970/29106] //system/vold:libvold clang++ cryptfs.cpp (priority: 16)
+[ 48% 13971/29106] //system/vold:libvold clang++ CryptoType.cpp (priority: 16)
+[ 48% 13972/29106] //system/vold:libvold clang++ Checkpoint.cpp (priority: 16)
+[ 48% 13973/29106] //system/vold:libvold clang++ EncryptInplace.cpp (priority: 16)
+[ 48% 13974/29106] //system/vold:libvold clang++ FileDeviceUtils.cpp (priority: 16)
