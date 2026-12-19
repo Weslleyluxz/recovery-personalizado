@@ -1,80 +1,80 @@
-Sat Dec 19 12:54:04 UTC 2026
- 12:54:04 up 43 min,  0 users,  load average: 3.51, 4.20, 3.65
+Sat Dec 19 12:57:05 UTC 2026
+ 12:57:05 up 46 min,  0 users,  load average: 3.66, 3.95, 3.65
                total        used        free      shared  buff/cache   available
-Mem:           15988        5168        2199          25        8620       10447
+Mem:           15988        5154        1819          25        9014       10461
 Swap:          32767         194       32573
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 194.3M  100
+/dev/zram0 partition  12G 194.1M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  127G   20G  87% /
-/dev/root       146G  127G   20G  87% /
+/dev/root       146G  127G   19G  88% /
+/dev/root       146G  127G   19G  88% /
   RSS COMMAND
-4238720 ninja
-100944 provjobd2564149
-87940 clang++.real
-84112 clang++.real
-80024 soong_ui
-68856 Runner.Worker
-58708 Runner.Listener
+4240448 ninja
+119408 clang++.real
+101452 provjobd2564149
+96488 clang++.real
+94116 clang++.real
+88932 soong_ui
+68976 Runner.Worker
 
-[ 37% 10953/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringpiece.cc (priority: 19)
-[ 37% 10954/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/structurally_valid.cc (priority: 19)
-[ 37% 10955/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/stringprintf.cc (priority: 19)
-[ 37% 10956/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/time.cc (priority: 19)
-[ 37% 10957/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/strutil.cc (priority: 19)
-[ 37% 10958/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format_lite.cc (priority: 19)
-[ 37% 10959/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.cc (priority: 19)
-[ 37% 10960/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/any.pb.cc (priority: 19)
-[ 37% 10961/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/api.pb.cc (priority: 19)
-[ 37% 10962/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/importer.cc (priority: 19)
-[ 37% 10963/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/compiler/parser.cc (priority: 19)
-[ 37% 10964/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor_database.cc (priority: 19)
-[ 37% 10965/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.pb.cc (priority: 19)
-[ 37% 10966/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/duration.pb.cc (priority: 19)
-[ 37% 10967/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/dynamic_message.cc (priority: 19)
-[ 37% 10968/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/empty.pb.cc (priority: 19)
-[ 37% 10969/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/field_mask.pb.cc (priority: 19)
-[ 37% 10970/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/extension_set_heavy.cc (priority: 19)
-[ 37% 10971/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/descriptor.cc (priority: 19)
-[ 37% 10972/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_bases.cc (priority: 19)
-[ 37% 10973/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_tctable_full.cc (priority: 19)
-[ 37% 10974/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/gzip_stream.cc (priority: 19)
-[ 37% 10975/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/printer.cc (priority: 19)
-[ 37% 10976/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/io/tokenizer.cc (priority: 19)
-[ 37% 10977/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/generated_message_reflection.cc (priority: 19)
-[ 37% 10978/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/map_field.cc (priority: 19)
-[ 37% 10979/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/reflection_ops.cc (priority: 19)
-[ 37% 10980/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/service.cc (priority: 19)
-[ 37% 10981/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/message.cc (priority: 19)
-[ 37% 10982/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/source_context.pb.cc (priority: 19)
-[ 37% 10983/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/stubs/substitute.cc (priority: 19)
-[ 37% 10984/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/timestamp.pb.cc (priority: 19)
-[ 37% 10985/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/struct.pb.cc (priority: 19)
-[ 37% 10986/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/type.pb.cc (priority: 19)
-[ 37% 10987/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/delimited_message_util.cc (priority: 19)
-[ 37% 10988/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/unknown_field_set.cc (priority: 19)
-[ 37% 10989/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/text_format.cc (priority: 19)
-[ 37% 10990/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/field_comparator.cc (priority: 19)
-[ 37% 10991/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/field_mask_util.cc (priority: 19)
-[ 37% 10992/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/datapiece.cc (priority: 19)
-[ 37% 10993/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/default_value_objectwriter.cc (priority: 19)
-[ 37% 10994/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/error_listener.cc (priority: 19)
-[ 37% 10995/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_escaping.cc (priority: 19)
-[ 37% 10996/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/field_mask_utility.cc (priority: 19)
-[ 37% 10997/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_stream_parser.cc (priority: 19)
-[ 37% 10998/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/json_objectwriter.cc (priority: 19)
-[ 37% 10999/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/object_writer.cc (priority: 19)
-[ 37% 11000/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/protostream_objectsource.cc (priority: 19)
-[ 37% 11001/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/proto_writer.cc (priority: 19)
-[ 37% 11002/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/protostream_objectwriter.cc (priority: 19)
-[ 37% 11003/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/type_info.cc (priority: 19)
-[ 37% 11004/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/internal/utility.cc (priority: 19)
-[ 37% 11005/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/json_util.cc (priority: 19)
-[ 37% 11006/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/time_util.cc (priority: 19)
-[ 37% 11007/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/type_resolver_util.cc (priority: 19)
-[ 37% 11008/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/util/message_differencer.cc (priority: 19)
-[ 37% 11009/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wire_format.cc (priority: 19)
-[ 37% 11010/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc (priority: 19)
-[ 37% 11011/29106] //external/protobuf:libprotobuf-cpp-full clang++ src/google/protobuf/wrappers.pb.cc (priority: 19)
-[ 37% 11012/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc (priority: 19)
+[ 43% 12749/29106] //external/icu/icu4c/source/i18n:libicui18n clang++ zonemeta.cpp (priority: 17)
+[ 43% 12750/29106] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_writer.cpp (priority: 17)
+[ 43% 12751/29106] //external/jsoncpp:libjsoncpp strip libjsoncpp.so (priority: 17)
+[ 43% 12752/29106] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_value.cpp (priority: 17)
+[ 43% 12753/29106] //external/jsoncpp:libjsoncpp clang++ src/lib_json/json_reader.cpp (priority: 17)
+[ 43% 12754/29106] //hardware/interfaces/keymaster/4.1/support:libkeymaster4_1support link libkeymaster4_1support.so [arm] (priority: 17)
+[ 43% 12755/29106] //system/extras/libjsonpb/parse:libjsonpbparse clang++ jsonpb.cpp (priority: 17)
+[ 43% 12756/29106] //system/keymaster:libkeymint link libkeymint.so [arm] (priority: 17)
+[ 43% 12757/29106] //system/security/keystore2/aaid:libkeystore2_aaid-rust rustc lib.rs (priority: 17)
+[ 43% 12758/29106] //system/security/keystore2/apc_compat:libkeystore2_apc_compat-rust rustc apc_compat.rs (priority: 17)
+[ 43% 12759/29106] //system/security/keystore2/src/crypto:libkeystore2_crypto link libkeystore2_crypto.so [arm] (priority: 17)
+[ 43% 12760/29106] //system/security/keystore2:libkeystore2_flags_rust rustc src/lib.rs (priority: 17)
+[ 43% 12761/29106] //system/security/keystore2/src/hal_instance_names:libkeystore2_hal_names_rust rustc lib.rs (priority: 17)
+[ 43% 12762/29106] //system/security/keystore2/src/km_compat:libkeystore2_km_compat rustc lib.rs (priority: 17)
+[ 43% 12763/29106] //system/security/keystore2/src/crypto:libkeystore2_crypto_rust rustc lib.rs (priority: 17)
+[ 43% 12764/29106] //system/vold:libkeystoreinfo link libkeystoreinfo.so (priority: 17)
+[ 43% 12765/29106] //system/core/libkeyutils:libkeyutils link libkeyutils.so (priority: 17)
+[ 43% 12766/29106] //system/logging/liblog:liblog clang stub.c [arm] (priority: 17)
+[ 43% 12767/29106] //system/logging/rust:liblog_event_list rustc liblog_event_list.rs (priority: 17)
+[ 43% 12768/29106] //system/security/keystore2/selinux:libkeystore2_selinux rustc src/lib.rs (priority: 17)
+[ 43% 12769/29106] //system/logging/logwrapper:liblogwrap strip liblogwrap.so [arm] (priority: 17)
+[ 43% 12770/29106] //system/core/fs_mgr/liblp:liblp strip liblp.so [arm] (priority: 17)
+[ 43% 12771/29106] //system/core/fs_mgr/liblp:liblp strip liblp.so (priority: 17)
+[ 43% 12772/29106] //system/logging/logwrapper:liblogwrap clang++ logwrap.cpp (priority: 17)
+[ 43% 12773/29106] //hardware/interfaces/security/keymint/support:libkeymint_support link libkeymint_support.so [arm] (priority: 17)
+[ 43% 12774/29106] //external/lz4/lib:liblz4 clang lz4frame.c (priority: 17)
+[ 43% 12775/29106] //external/lz4/lib:liblz4 clang xxhash.c (priority: 17)
+[ 43% 12776/29106] //external/lz4/lib:liblz4 clang lz4hc.c (priority: 17)
+[ 43% 12777/29106] //external/lz4/lib:liblz4 clang lz4.c (priority: 17)
+[ 43% 12778/29106] //external/lz4/lib:liblz4 clang lz4frame.c (priority: 17)
+[ 43% 12779/29106] //external/lz4/lib:liblz4 clang xxhash.c (priority: 17)
+[ 43% 12780/29106] //external/lzma/C:liblzma link liblzma.so (priority: 17)
+[ 43% 12781/29106] //external/lzma/C:liblzma link liblzma.so [arm] (priority: 17)
+[ 43% 12782/29106] //external/lzma/C:liblzma strip liblzma.so (priority: 17)
+[ 43% 12783/29106] //external/minijail:libminijail_gen_constants_obj clang gen_constants.c (priority: 17)
+[ 43% 12784/29106] //external/minijail:libminijail_gen_constants_obj clang gen_constants.c [arm] (priority: 17)
+[ 43% 12785/29106] //external/minijail:libminijail_gen_syscall_obj clang gen_syscalls.c (priority: 17)
+[ 43% 12786/29106] //external/minijail:libminijail_gen_syscall_obj clang gen_syscalls.c [arm] (priority: 17)
+[ 43% 12787/29106] //external/lz4/lib:liblz4 clang lz4.c (priority: 17)
+[ 43% 12788/29106] //bootable/recovery/otautil:libotautil static link libotautil.a (priority: 17)
+[ 43% 12789/29106] //external/pcre:libpcre2 generate toc libpcre2.so [linux_glibc] (priority: 17)
+[ 43% 12790/29106] //external/libpng:libpng generate toc libpng.so (priority: 17)
+[ 43% 12791/29106] //external/modp_b64:libmodpb64 clang++ modp_b64.cc [arm] (priority: 17)
+[ 43% 12792/29106] //external/libpng:libpng link libpng.so [arm] (priority: 17)
+[ 43% 12793/29106] //system/core/libprocessgroup:libprocessgroup clang++ processgroup.cpp [linux_glibc] (priority: 17)
+[ 43% 12794/29106] //external/lz4/lib:liblz4 clang lz4hc.c (priority: 17)
+[ 43% 12795/29106] //system/core/libprocessgroup:libprocessgroup clang++ sched_policy.cpp [linux_glibc] (priority: 17)
+[ 43% 12796/29106] //system/libprocinfo:libprocinfo clang++ process.cpp (priority: 17)
+[ 43% 12797/29106] //external/protobuf:libprotobuf-cpp-full strip libprotobuf-cpp-full.so (priority: 17)
+[ 43% 12798/29106] //external/protobuf:libprotobuf-cpp-lite strip libprotobuf-cpp-lite.so (priority: 17)
+[ 43% 12799/29106] //external/protobuf:libprotobuf-cpp-lite generate toc libprotobuf-cpp-lite.so (priority: 17)
+[ 43% 12800/29106] //system/core/libprocessgroup:libprocessgroup clang++ cgroup_map.cpp [linux_glibc] (priority: 17)
+[ 43% 12801/29106] //system/core/libprocessgroup:libprocessgroup clang++ task_profiles.cpp [linux_glibc] (priority: 17)
+[ 43% 12802/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/any_lite.cc [linux_glibc] (priority: 17)
+[ 43% 12803/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenaz_sampler.cc [linux_glibc] (priority: 17)
+[ 43% 12804/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arena.cc [linux_glibc] (priority: 17)
+[ 43% 12805/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/arenastring.cc [linux_glibc] (priority: 17)
+[ 43% 12806/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_enum_util.cc [linux_glibc] (priority: 17)
+[ 44% 12807/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_util.cc [linux_glibc] (priority: 17)
+[ 44% 12808/29106] //external/protobuf:libprotobuf-cpp-lite clang++ src/google/protobuf/generated_message_tctable_lite.cc [linux_glibc] (priority: 17)
