@@ -100,7 +100,8 @@ TW_DEFAULT_BRIGHTNESS := 160
 TW_FRAMERATE := 60
 
 # TWRP / OrangeFox
-TW_EXTRA_LANGUAGES := true
+# v4c: sem os idiomas extras (fonte chinesa wqy de 5 MB + zh/es/hu). O pt_BR fica (não está no pacote extra).
+TW_EXTRA_LANGUAGES := false
 TW_DEFAULT_LANGUAGE := pt_BR
 TW_USE_TOOLBOX := true
 TW_INCLUDE_REPACKTOOLS := false
