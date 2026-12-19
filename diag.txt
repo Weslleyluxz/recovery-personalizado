@@ -1,80 +1,80 @@
-Sat Dec 19 13:09:12 UTC 2026
- 13:09:12 up 58 min,  0 users,  load average: 3.33, 3.36, 3.46
+Sat Dec 19 13:12:13 UTC 2026
+ 13:12:13 up  1:01,  0 users,  load average: 3.45, 3.43, 3.47
                total        used        free      shared  buff/cache   available
-Mem:           15988        5279         281          34       10426       10327
-Swap:          32767         181       32586
+Mem:           15988        5263         293          34       10432       10344
+Swap:          32767         180       32587
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 181.6M  100
+/dev/zram0 partition  12G 180.3M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  128G   18G  89% /
-/dev/root       146G  128G   18G  89% /
+/dev/root       146G  129G   17G  89% /
+/dev/root       146G  129G   17G  89% /
   RSS COMMAND
-4247924 ninja
-139252 clang++.real
-136904 clang++.real
-131036 soong_ui
-102272 provjobd2564149
-102560 Runner.Worker
-76468 clang++.real
+4250212 ninja
+135424 soong_ui
+115520 clang++.real
+105688 clang++.real
+102748 provjobd2564149
+102528 Runner.Worker
+69252 clang++.real
 
-[ 66% 19383/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
-[ 66% 19384/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
-[ 66% 19385/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
-[ 66% 19386/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
-[ 66% 19387/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
-[ 66% 19388/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
-[ 66% 19389/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
-[ 66% 19390/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
-[ 66% 19391/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
-[ 66% 19392/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
-[ 66% 19393/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
-[ 66% 19394/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
-[ 66% 19395/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
-[ 66% 19396/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
-[ 66% 19397/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
-[ 66% 19398/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
-[ 66% 19399/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
-[ 66% 19400/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp (priority: 12)
-[ 66% 19401/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
-[ 66% 19402/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
-[ 66% 19403/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp (priority: 12)
-[ 66% 19404/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 12)
-[ 66% 19405/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
-[ 66% 19406/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
-[ 66% 19407/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
-[ 66% 19408/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
-[ 66% 19409/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
-[ 66% 19410/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
-[ 66% 19411/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
-[ 66% 19412/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
-[ 66% 19413/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
-[ 66% 19414/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
-[ 66% 19415/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
-[ 66% 19416/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
-[ 66% 19417/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
-[ 66% 19418/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
-[ 66% 19419/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
-[ 66% 19420/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
-[ 66% 19421/29106] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so (priority: 12)
-[ 66% 19422/29106] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm] (priority: 12)
-[ 66% 19423/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
-[ 66% 19424/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp (priority: 12)
-[ 66% 19425/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
-[ 66% 19426/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm] (priority: 12)
-[ 66% 19427/29106] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so (priority: 12)
-[ 66% 19428/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp (priority: 12)
-[ 66% 19429/29106] //system/security/keystore2/aidl:android.security.maintenance-ndk static link android.security.maintenance-ndk.a (priority: 12)
-[ 66% 19430/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 12)
-[ 66% 19431/29106] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm] (priority: 12)
-[ 66% 19432/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 12)
-[ 66% 19433/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp (priority: 12)
-[ 66% 19434/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 12)
-[ 66% 19435/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 12)
-[ 66% 19436/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 12)
-[ 66% 19437/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 12)
-[ 66% 19438/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 12)
-[ 66% 19439/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 12)
-[ 66% 19440/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 12)
-[ 66% 19441/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 12)
-[ 66% 19442/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 12)
+[ 72% 21043/29106] //external/libxml2:libxml2 clang xmlschemas.c [arm] (priority: 12)
+[ 72% 21044/29106] //bionic/linker:linker clang++ linker_dlwarning.cpp (priority: 12)
+[ 72% 21045/29106] //bionic/linker:linker clang++ linker_cfi.cpp (priority: 12)
+[ 72% 21046/29106] //bionic/linker:linker clang++ linker_debug.cpp (priority: 12)
+[ 72% 21047/29106] //bionic/linker:linker clang++ linker_gdb_support.cpp (priority: 12)
+[ 72% 21048/29106] //bionic/linker:linker clang++ linker.cpp (priority: 12)
+[ 72% 21049/29106] //bionic/linker:linker clang linker_libc_support.c (priority: 12)
+[ 72% 21050/29106] //bionic/linker:linker clang++ linker_libcxx_support.cpp (priority: 12)
+[ 72% 21051/29106] //bionic/linker:linker clang++ linker_globals.cpp (priority: 12)
+[ 72% 21052/29106] //bionic/linker:linker clang++ linker_config.cpp (priority: 12)
+[ 72% 21053/29106] //bionic/linker:linker clang++ linker_namespaces.cpp (priority: 12)
+[ 72% 21054/29106] //bionic/linker:linker clang++ linker_logger.cpp (priority: 12)
+[ 72% 21055/29106] //bionic/linker:linker clang++ linker_mapped_file_fragment.cpp (priority: 12)
+[ 72% 21056/29106] //bionic/linker:linker clang++ linker_note_gnu_property.cpp (priority: 12)
+[ 72% 21057/29106] //bionic/linker:linker clang++ linker_phdr.cpp (priority: 12)
+[ 72% 21058/29106] //bionic/linker:linker clang++ linker_sdk_versions.cpp (priority: 12)
+[ 72% 21059/29106] //bionic/linker:linker clang++ linker_relocate.cpp (priority: 12)
+[ 72% 21060/29106] //bionic/linker:linker clang++ linker_transparent_hugepage_support.cpp (priority: 12)
+[ 72% 21061/29106] //bionic/linker:linker clang++ linker_tls.cpp (priority: 12)
+[ 72% 21062/29106] //bionic/linker:linker clang++ linker_soinfo.cpp (priority: 12)
+[ 72% 21063/29106] //bionic/linker:linker clang++ rt.cpp (priority: 12)
+[ 72% 21064/29106] //bionic/linker:linker clang++ linker_debuggerd_android.cpp (priority: 12)
+[ 72% 21065/29106] //bionic/linker:linker clang arch/arm64/begin.S (priority: 12)
+[ 72% 21066/29106] //bionic/linker:linker clang arch/arm64/tlsdesc_resolver.S (priority: 12)
+[ 72% 21067/29106] //bionic/linker:linker clang++ linker_translate_path.cpp (priority: 12)
+[ 72% 21068/29106] //bionic/linker:linker clang++ arch/arm_neon/linker_gnu_hash_neon.cpp (priority: 12)
+[ 72% 21069/29106] //bionic/linker:linker clang++ linker_utils.cpp (priority: 12)
+[ 72% 21070/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexemptydefault.cc [linux_glibc] (priority: 12)
+[ 72% 21071/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexdefault.cc [linux_glibc] (priority: 12)
+[ 72% 21072/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/apexplatform.cc [linux_glibc] (priority: 12)
+[ 72% 21073/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/isolateddefault.cc [linux_glibc] (priority: 12)
+[ 72% 21074/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/fuzzdefault.cc [linux_glibc] (priority: 12)
+[ 72% 21075/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/postinstall.cc [linux_glibc] (priority: 12)
+[ 72% 21076/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/productdefault.cc [linux_glibc] (priority: 12)
+[ 72% 21077/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/recoverydefault.cc [linux_glibc] (priority: 12)
+[ 72% 21078/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/sphal.cc [linux_glibc] (priority: 12)
+[ 72% 21079/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/rs.cc [linux_glibc] (priority: 12)
+[ 72% 21080/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/system.cc [linux_glibc] (priority: 12)
+[ 72% 21081/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/unrestricteddefault.cc [linux_glibc] (priority: 12)
+[ 72% 21082/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/systemdefault.cc [linux_glibc] (priority: 12)
+[ 72% 21083/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndk.cc [linux_glibc] (priority: 12)
+[ 72% 21084/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vndkinsystem.cc [linux_glibc] (priority: 12)
+[ 72% 21085/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/namespace/vendordefault.cc [linux_glibc] (priority: 12)
+[ 72% 21086/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/fuzz.cc [linux_glibc] (priority: 12)
+[ 72% 21087/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/isolated.cc [linux_glibc] (priority: 12)
+[ 72% 21088/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/legacy.cc [linux_glibc] (priority: 12)
+[ 72% 21089/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/apexdefault.cc [linux_glibc] (priority: 12)
+[ 72% 21090/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/postinstall.cc [linux_glibc] (priority: 12)
+[ 72% 21091/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/recovery.cc [linux_glibc] (priority: 12)
+[ 72% 21092/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/product.cc [linux_glibc] (priority: 12)
+[ 72% 21093/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/sectionbuilder.cc [linux_glibc] (priority: 12)
+[ 72% 21094/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/system.cc [linux_glibc] (priority: 12)
+[ 72% 21095/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/unrestricted.cc [linux_glibc] (priority: 12)
+[ 72% 21096/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/section/vendor.cc [linux_glibc] (priority: 12)
+[ 72% 21097/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/apexconfig.cc [linux_glibc] (priority: 12)
+[ 72% 21098/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/baseconfig.cc [linux_glibc] (priority: 12)
+[ 72% 21099/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/legacy.cc [linux_glibc] (priority: 12)
+[ 72% 21100/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/context/context.cc [linux_glibc] (priority: 12)
+[ 72% 21101/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/configuration/recovery.cc [linux_glibc] (priority: 12)
+[ 72% 21102/29106] //system/linkerconfig:linkerconfig_contents clang++ contents/common/system_links.cc [linux_glibc] (priority: 12)
