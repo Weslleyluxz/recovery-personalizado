@@ -1,0 +1,80 @@
+Sat Dec 19 12:32:53 UTC 2026
+ 12:32:53 up 22 min,  0 users,  load average: 3.78, 2.88, 1.88
+               total        used        free      shared  buff/cache   available
+Mem:           15988       14722         275           8         990         744
+Swap:          32767       10220       22547
+NAME       TYPE      SIZE USED PRIO
+/dev/zram0 partition  12G  10G  100
+/swapfile2 file       20G   0B   10
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       146G  121G   25G  83% /
+/dev/root       146G  121G   25G  83% /
+  RSS COMMAND
+12191096 soong_build
+81732 provjobd2564149
+44016 multipathd
+27792 Runner.Listener
+18276 Runner.Worker
+17100 php-fpm8.1
+16668 python3
+
+[ 94% 1102/1162] compile /mnt/out/host/linux-x86/bin/go/kernel-config-soong-rules/pkg/android/soong/kernel/configs.a
+[ 94% 1103/1162] compile /mnt/out/host/linux-x86/bin/go/soong-aidl-library/pkg/android/soong/aidl_library.a
+[ 95% 1104/1162] compile /mnt/out/host/linux-x86/bin/go/soong-bloaty/pkg/android/soong/bloaty.a
+[ 95% 1105/1162] compile /mnt/out/host/linux-x86/bin/go/soong-aconfig/pkg/android/soong/aconfig.a
+[ 95% 1106/1162] compile /mnt/out/host/linux-x86/bin/go/soong-fuzz/pkg/android/soong/fuzz.a
+[ 95% 1107/1162] compile /mnt/out/host/linux-x86/bin/go/soong-dexpreopt/pkg/android/soong/dexpreopt.a
+[ 95% 1108/1162] compile /mnt/out/host/linux-x86/bin/go/soong-icu/pkg/android/soong/icu.a
+[ 95% 1109/1162] compile /mnt/out/host/linux-x86/bin/go/soong-cc-config/pkg/android/soong/cc/config.a
+[ 95% 1110/1162] compile /mnt/out/host/linux-x86/bin/go/soong-java-config/pkg/android/soong/java/config.a
+[ 95% 1111/1162] compile /mnt/out/host/linux-x86/bin/go/soong-java-config-error_prone/pkg/android/soong/java/config/error_prone.a
+[ 95% 1112/1162] compile /mnt/out/host/linux-x86/bin/go/soong-genrule/pkg/android/soong/genrule.a
+[ 95% 1113/1162] compile /mnt/out/host/linux-x86/bin/go/soong-multitree/pkg/android/soong/multitree.a
+[ 95% 1114/1162] compile /mnt/out/host/linux-x86/bin/go/soong-fs_config/pkg/android/soong/fs_config.a
+[ 95% 1115/1162] compile /mnt/out/host/linux-x86/bin/go/soong-phony/pkg/android/soong/phony.a
+[ 96% 1116/1162] compile /mnt/out/host/linux-x86/bin/go/soong-provenance/pkg/android/soong/provenance.a
+[ 96% 1117/1162] compile /mnt/out/host/linux-x86/bin/go/soong-rust-config/pkg/android/soong/rust/config.a
+[ 96% 1118/1162] compile /mnt/out/host/linux-x86/bin/go/soong-libchrome/pkg/android/soong/external/libchrome.a
+[ 96% 1119/1162] compile /mnt/out/host/linux-x86/bin/go/soong-snapshot/pkg/android/soong/snapshot.a
+[ 96% 1120/1162] compile /mnt/out/host/linux-x86/bin/go/soong-tradefed/pkg/android/soong/tradefed.a
+[ 96% 1121/1162] compile /mnt/out/host/linux-x86/bin/go/soong-testing/pkg/android/soong/testing.a
+[ 96% 1122/1162] compile /mnt/out/host/linux-x86/bin/go/soong-twrp-generator/pkg/twrp/soong/generator.a
+[ 96% 1123/1162] compile /mnt/out/host/linux-x86/bin/go/vintf-compatibility-matrix-soong-rules/pkg/android/soong/vintf-compatibility-matrix.a
+[ 96% 1124/1162] compile /mnt/out/host/linux-x86/bin/go/soong-etc/pkg/android/soong/etc.a
+[ 96% 1125/1162] compile /mnt/out/host/linux-x86/bin/go/soong-ca-certificates/pkg/android/soong/system/ca-certificates.a
+[ 96% 1126/1162] compile /mnt/out/host/linux-x86/bin/go/soong-ca-certificates-apex/pkg/android/soong/external/conscrypt/apex/ca-certificates.a
+[ 96% 1127/1162] compile /mnt/out/host/linux-x86/bin/go/soong-xml/pkg/android/soong/xml.a
+[ 97% 1128/1162] compile /mnt/out/host/linux-x86/bin/go/soong-cc/pkg/android/soong/cc.a
+[ 97% 1129/1162] compile /mnt/out/host/linux-x86/bin/go/soong-clang/pkg/android/soong/external/clang.a
+[ 97% 1130/1162] compile /mnt/out/host/linux-x86/bin/go/soong-android-sdk/pkg/android/soong/android_sdk.a
+[ 97% 1131/1162] compile /mnt/out/host/linux-x86/bin/go/soong-bpf/pkg/android/soong/bpf.a
+[ 97% 1132/1162] compile /mnt/out/host/linux-x86/bin/go/soong-libaosprecovery_defaults/pkg/bootable/recovery/libaosprecovery.a
+[ 97% 1133/1162] compile /mnt/out/host/linux-x86/bin/go/soong-kernel/pkg/android/soong/kernel.a
+[ 97% 1134/1162] compile /mnt/out/host/linux-x86/bin/go/soong-clang-prebuilts/pkg/android/soong/prebuilts/clang/host/linux-x86/clangprebuilts.a
+[ 97% 1135/1162] compile /mnt/out/host/linux-x86/bin/go/soong-libguitwrp_defaults/pkg/bootable/recovery/gui.a
+[ 97% 1136/1162] compile /mnt/out/host/linux-x86/bin/go/soong-libminuitwrp_defaults/pkg/bootable/recovery/minuitwrp.a
+[ 97% 1137/1162] compile /mnt/out/host/linux-x86/bin/go/soong-linkerconfig/pkg/android/soong/linkerconfig.a
+[ 97% 1138/1162] compile /mnt/out/host/linux-x86/bin/go/soong-llvm/pkg/android/soong/external/llvm.a
+[ 98% 1139/1162] compile /mnt/out/host/linux-x86/bin/go/soong-python/pkg/android/soong/python.a
+[ 98% 1140/1162] compile /mnt/out/host/linux-x86/bin/go/soong-filesystem/pkg/android/soong/filesystem.a
+[ 98% 1141/1162] compile /mnt/out/host/linux-x86/bin/go/soong-vold_defaults/pkg/system/vold.a
+[ 98% 1142/1162] compile /mnt/out/host/linux-x86/bin/go/soong-rust/pkg/android/soong/rust.a
+[ 98% 1143/1162] compile /mnt/out/host/linux-x86/bin/go/soong-rust-prebuilts/pkg/android/soong/prebuilts/rust/rustprebuilts.a
+[ 98% 1144/1162] compile /mnt/out/host/linux-x86/bin/go/soong-java/pkg/android/soong/java.a
+[ 98% 1145/1162] compile /mnt/out/host/linux-x86/bin/go/soong-aconfig-codegen/pkg/android/soong/aconfig/codegen.a
+[ 98% 1146/1162] compile /mnt/out/host/linux-x86/bin/go/hidl-soong-rules/pkg/android/soong/hidl.a
+[ 98% 1147/1162] compile /mnt/out/host/linux-x86/bin/go/soong-csuite/pkg/android/soong/csuite.a
+[ 98% 1148/1162] compile /mnt/out/host/linux-x86/bin/go/soong-api/pkg/android/soong/api.a
+[ 98% 1149/1162] compile /mnt/out/host/linux-x86/bin/go/soong-suite-harness/pkg/android/soong/tradefed/suite_harness.a
+[ 98% 1150/1162] compile /mnt/out/host/linux-x86/bin/go/aidl-soong-rules/pkg/android/soong/aidl.a
+[ 99% 1151/1162] compile /mnt/out/host/linux-x86/bin/go/xsdc-soong-rules/pkg/android/soong/xsdc.a
+[ 99% 1152/1162] compile /mnt/out/host/linux-x86/bin/go/soong-sh/pkg/android/soong/sh.a
+[ 99% 1153/1162] compile /mnt/out/host/linux-x86/bin/go/soong-sysprop/pkg/android/soong/sysprop.a
+[ 99% 1154/1162] compile /mnt/out/host/linux-x86/bin/go/soong-selinux/pkg/android/soong/selinux.a
+[ 99% 1155/1162] compile /mnt/out/host/linux-x86/bin/go/soong-apex/pkg/android/soong/apex.a
+[ 99% 1156/1162] compile /mnt/out/host/linux-x86/bin/go/soong-bp2build/pkg/android/soong/bp2build.a
+[ 99% 1157/1162] compile /mnt/out/host/linux-x86/bin/go/soong-art/pkg/android/soong/art.a
+[ 99% 1158/1162] compile /mnt/out/host/linux-x86/bin/go/soong-sdk/pkg/android/soong/sdk.a
+[ 99% 1159/1162] compile /mnt/out/host/linux-x86/bin/go/soong_build/obj/soong_build.a
+[ 99% 1160/1162] link /mnt/out/host/linux-x86/bin/go/soong_build/obj/a.out
+[ 99% 1161/1162] cp /mnt/out/host/linux-x86/bin/soong_build
