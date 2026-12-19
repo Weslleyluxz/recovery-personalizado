@@ -1,80 +1,80 @@
-Sat Dec 19 13:06:10 UTC 2026
- 13:06:10 up 55 min,  0 users,  load average: 3.40, 3.47, 3.52
+Sat Dec 19 13:09:12 UTC 2026
+ 13:09:12 up 58 min,  0 users,  load average: 3.33, 3.36, 3.46
                total        used        free      shared  buff/cache   available
-Mem:           15988        5036         927          34       10023       10570
-Swap:          32767         182       32585
+Mem:           15988        5279         281          34       10426       10327
+Swap:          32767         181       32586
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 182.3M  100
+/dev/zram0 partition  12G 181.6M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  128G   18G  88% /
-/dev/root       146G  128G   18G  88% /
+/dev/root       146G  128G   18G  89% /
+/dev/root       146G  128G   18G  89% /
   RSS COMMAND
-4244976 ninja
-108624 soong_ui
-102688 provjobd2564149
-101744 Runner.Worker
-59900 Runner.Listener
-48632 clang++.real
-45920 clang++.real
+4247924 ninja
+139252 clang++.real
+136904 clang++.real
+131036 soong_ui
+102272 provjobd2564149
+102560 Runner.Worker
+76468 clang++.real
 
-[ 57% 16750/29106] //external/libcxxabi:libc++abi clang++ src/cxa_virtual.cpp (priority: 13)
-[ 57% 16751/29106] //external/libcxxabi:libc++abi clang++ src/cxa_vector.cpp (priority: 13)
-[ 57% 16752/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_exception.cpp (priority: 13)
-[ 57% 16753/29106] //external/libcxxabi:libc++abi clang++ src/fallback_malloc.cpp (priority: 13)
-[ 57% 16754/29106] //external/libcxxabi:libc++abi clang++ src/private_typeinfo.cpp (priority: 13)
-[ 57% 16755/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_typeinfo.cpp (priority: 13)
-[ 57% 16756/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_new_delete.cpp (priority: 13)
-[ 57% 16757/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_stdexcept.cpp (priority: 13)
-[ 57% 16758/29106] //external/libcxx:libc++fs clang++ src/filesystem/directory_iterator.cpp (priority: 13)
-[ 57% 16759/29106] //external/libcxx:libc++fs static link libc++fs.a (priority: 13)
-[ 57% 16760/29106] //bionic/libc:libc_bionic clang++ bionic/NetdClientDispatch.cpp (priority: 13)
-[ 57% 16761/29106] //external/libcxxabi:libc++demangle clang++ src/cxa_demangle.cpp (priority: 13)
-[ 57% 16762/29106] //bionic/libc:libc_bionic clang++ bionic/__bionic_get_shell_path.cpp (priority: 13)
-[ 57% 16763/29106] //bionic/libc:libc_bionic clang++ bionic/__cmsg_nxthdr.cpp (priority: 13)
-[ 57% 16764/29106] //bionic/libc:libc_bionic clang++ bionic/__cxa_thread_atexit_impl.cpp (priority: 13)
-[ 57% 16765/29106] //bionic/libc:libc_bionic clang++ bionic/__errno.cpp (priority: 13)
-[ 57% 16766/29106] //bionic/libc:libc_bionic clang++ bionic/__gnu_basename.cpp (priority: 13)
-[ 57% 16767/29106] //bionic/libc:libc_bionic clang++ bionic/__libc_current_sigrtmax.cpp (priority: 13)
-[ 57% 16768/29106] //bionic/libc:libc_bionic clang++ bionic/__libc_current_sigrtmin.cpp (priority: 13)
-[ 57% 16769/29106] //bionic/libc:libc_bionic clang++ bionic/accept.cpp (priority: 13)
-[ 57% 16770/29106] //bionic/libc:libc_bionic clang++ bionic/abort.cpp (priority: 13)
-[ 57% 16771/29106] //bionic/libc:libc_bionic clang++ bionic/access.cpp (priority: 13)
-[ 57% 16772/29106] //bionic/libc:libc_bionic clang++ bionic/android_set_abort_message.cpp (priority: 13)
-[ 57% 16773/29106] //bionic/libc:libc_bionic clang++ bionic/android_crash_detail.cpp (priority: 13)
-[ 57% 16774/29106] //bionic/libc:libc_bionic clang++ bionic/android_unsafe_frame_pointer_chase.cpp (priority: 13)
-[ 57% 16775/29106] //bionic/libc:libc_bionic clang++ bionic/arpa_inet.cpp (priority: 13)
-[ 57% 16776/29106] //bionic/libc:libc_bionic clang++ bionic/assert.cpp (priority: 13)
-[ 57% 16777/29106] //bionic/libc:libc_bionic clang++ bionic/atexit.cpp (priority: 13)
-[ 57% 16778/29106] //bionic/libc:libc_bionic clang++ bionic/atof.cpp (priority: 13)
-[ 57% 16779/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_arc4random.cpp (priority: 13)
-[ 57% 16780/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_allocator.cpp (priority: 13)
-[ 57% 16781/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_futex.cpp (priority: 13)
-[ 57% 16782/29106] //external/libcxx:libc++fs clang++ src/filesystem/operations.cpp (priority: 13)
-[ 57% 16783/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_elf_tls.cpp (priority: 13)
-[ 57% 16784/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_netlink.cpp (priority: 13)
-[ 57% 16785/29106] //bionic/libc:libc_bionic clang++ bionic/brk.cpp (priority: 13)
-[ 57% 16786/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_time_conversions.cpp (priority: 13)
-[ 57% 16787/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_systrace.cpp (priority: 13)
-[ 57% 16788/29106] //bionic/libc:libc_bionic clang++ bionic/c16rtomb.cpp (priority: 13)
-[ 57% 16789/29106] //bionic/libc:libc_bionic clang++ bionic/c32rtomb.cpp (priority: 13)
-[ 57% 16790/29106] //bionic/libc:libc_bionic clang++ bionic/chmod.cpp (priority: 13)
-[ 57% 16791/29106] //bionic/libc:libc_bionic clang++ bionic/chown.cpp (priority: 13)
-[ 57% 16792/29106] //bionic/libc:libc_bionic clang++ bionic/clearenv.cpp (priority: 13)
-[ 57% 16793/29106] //bionic/libc:libc_bionic clang++ bionic/clock.cpp (priority: 13)
-[ 57% 16794/29106] //bionic/libc:libc_bionic clang++ bionic/clock_nanosleep.cpp (priority: 13)
-[ 57% 16795/29106] //bionic/libc:libc_bionic clang++ bionic/clock_getcpuclockid.cpp (priority: 13)
-[ 57% 16796/29106] //bionic/libc:libc_bionic clang++ bionic/ctype.cpp (priority: 13)
-[ 57% 16797/29106] //bionic/libc:libc_bionic clang++ bionic/clone.cpp (priority: 13)
-[ 57% 16798/29106] //bionic/libc:libc_bionic clang++ bionic/dirent.cpp (priority: 13)
-[ 57% 16799/29106] //bionic/libc:libc_bionic clang++ bionic/dup.cpp (priority: 13)
-[ 57% 16800/29106] //bionic/libc:libc_bionic clang++ bionic/environ.cpp (priority: 13)
-[ 57% 16801/29106] //bionic/libc:libc_bionic clang++ bionic/error.cpp (priority: 13)
-[ 57% 16802/29106] //bionic/libc:libc_bionic clang++ bionic/eventfd.cpp (priority: 13)
-[ 57% 16803/29106] //bionic/libc:libc_bionic clang++ bionic/execinfo.cpp (priority: 13)
-[ 57% 16804/29106] //bionic/libc:libc_bionic clang++ bionic/exec.cpp (priority: 13)
-[ 57% 16805/29106] //bionic/libc:libc_bionic clang++ bionic/faccessat.cpp (priority: 13)
-[ 57% 16806/29106] //bionic/libc:libc_bionic clang++ bionic/exit.cpp (priority: 13)
-[ 57% 16807/29106] //bionic/libc:libc_bionic clang++ bionic/fchmod.cpp (priority: 13)
-[ 57% 16808/29106] //bionic/libc:libc_bionic clang++ bionic/fchmodat.cpp (priority: 13)
-[ 57% 16809/29106] //bionic/libc:libc_bionic clang++ bionic/fcntl.cpp (priority: 13)
+[ 66% 19383/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 66% 19384/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
+[ 66% 19385/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 66% 19386/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 66% 19387/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 66% 19388/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
+[ 66% 19389/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
+[ 66% 19390/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
+[ 66% 19391/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
+[ 66% 19392/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 66% 19393/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 66% 19394/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 66% 19395/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
+[ 66% 19396/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 66% 19397/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 66% 19398/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
+[ 66% 19399/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
+[ 66% 19400/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp (priority: 12)
+[ 66% 19401/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-cpp clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 66% 19402/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp (priority: 12)
+[ 66% 19403/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp (priority: 12)
+[ 66% 19404/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp (priority: 12)
+[ 66% 19405/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp (priority: 12)
+[ 66% 19406/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp (priority: 12)
+[ 66% 19407/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp (priority: 12)
+[ 66% 19408/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp (priority: 12)
+[ 66% 19409/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp (priority: 12)
+[ 66% 19410/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp (priority: 12)
+[ 66% 19411/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Braking.cpp [arm] (priority: 12)
+[ 66% 19412/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp (priority: 12)
+[ 66% 19413/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/BrakingPwle.cpp [arm] (priority: 12)
+[ 66% 19414/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositePrimitive.cpp [arm] (priority: 12)
+[ 66% 19415/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/Effect.cpp [arm] (priority: 12)
+[ 66% 19416/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/EffectStrength.cpp [arm] (priority: 12)
+[ 66% 19417/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/ActivePwle.cpp [arm] (priority: 12)
+[ 66% 19418/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/CompositeEffect.cpp [arm] (priority: 12)
+[ 66% 19419/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorCallback.cpp [arm] (priority: 12)
+[ 66% 19420/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibrator.cpp [arm] (priority: 12)
+[ 66% 19421/29106] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so (priority: 12)
+[ 66% 19422/29106] //hardware/interfaces/vibrator/1.1:android.hardware.vibrator@1.1 generate toc android.hardware.vibrator@1.1.so [arm] (priority: 12)
+[ 66% 19423/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/IVibratorManager.cpp [arm] (priority: 12)
+[ 66% 19424/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp (priority: 12)
+[ 66% 19425/29106] //hardware/interfaces/vibrator/aidl:android.hardware.vibrator-V2-ndk clang++ android/hardware/vibrator/PrimitivePwle.cpp [arm] (priority: 12)
+[ 66% 19426/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/types.cpp [arm] (priority: 12)
+[ 66% 19427/29106] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 generate toc android.hidl.token@1.0.so (priority: 12)
+[ 66% 19428/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp (priority: 12)
+[ 66% 19429/29106] //system/security/keystore2/aidl:android.security.maintenance-ndk static link android.security.maintenance-ndk.a (priority: 12)
+[ 66% 19430/29106] //hardware/interfaces/vibrator/1.2:android.hardware.vibrator@1.2 clang++ android/hardware/vibrator/1.2/VibratorAll.cpp [arm] (priority: 12)
+[ 66% 19431/29106] //system/libhidl/transport/token/1.0:android.hidl.token@1.0 clang++ android/hidl/token/1.0/TokenManagerAll.cpp [arm] (priority: 12)
+[ 66% 19432/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/AuthenticatorSpec.cpp (priority: 12)
+[ 66% 19433/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Domain.cpp (priority: 12)
+[ 66% 19434/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/Authorization.cpp (priority: 12)
+[ 66% 19435/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/CreateOperationResponse.cpp (priority: 12)
+[ 66% 19436/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/EphemeralStorageKeyResponse.cpp (priority: 12)
+[ 66% 19437/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreOperation.cpp (priority: 12)
+[ 66% 19438/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyDescriptor.cpp (priority: 12)
+[ 66% 19439/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreService.cpp (priority: 12)
+[ 66% 19440/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/IKeystoreSecurityLevel.cpp (priority: 12)
+[ 66% 19441/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyEntryResponse.cpp (priority: 12)
+[ 66% 19442/29106] //system/hardware/interfaces/keystore2/aidl:android.system.keystore2-V3-ndk clang++ android/system/keystore2/KeyPermission.cpp (priority: 12)
