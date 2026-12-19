@@ -1,80 +1,80 @@
-Sat Dec 19 12:41:58 UTC 2026
- 12:41:58 up 31 min,  0 users,  load average: 4.58, 3.76, 2.66
+Sat Dec 19 12:45:00 UTC 2026
+ 12:45:00 up 34 min,  0 users,  load average: 5.29, 4.38, 3.09
                total        used        free      shared  buff/cache   available
-Mem:           15988        5210        3000          17        7777       10413
-Swap:          32767         216       32551
+Mem:           15988        5522        2108          22        8357       10097
+Swap:          32767         205       32562
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 216.3M  100
+/dev/zram0 partition  12G 205.6M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  125G   21G  87% /
-/dev/root       146G  125G   21G  87% /
+/dev/root       146G  126G   20G  87% /
+/dev/root       146G  126G   20G  87% /
   RSS COMMAND
-4231756 ninja
-131912 clang++.real
-100268 provjobd2564149
-89996 clang++.real
-77324 clang++.real
-53900 Runner.Worker
-48148 Runner.Listener
+4234268 ninja
+412300 rustc
+152264 clang++.real
+146332 clang++.real
+100872 provjobd2564149
+61176 Runner.Worker
+57344 soong_ui
 
-[ 12% 3623/29106] //system/core/libvndksupport:libvndksupport generate toc libvndksupport.so [arm] (priority: 36)
-[ 12% 3624/29106]  (priority: 35)
-[ 12% 3625/29106]  (priority: 35)
-[ 12% 3626/29106] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 strip android.hardware.keymaster@3.0.so (priority: 35)
-[ 12% 3627/29106] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk strip android.hardware.security.secureclock-V1-ndk.so (priority: 35)
-[ 12% 3628/29106]  (priority: 35)
-[ 12% 3629/29106]  (priority: 35)
-[ 12% 3630/29106] //bionic/linker:ld-android clang++ ld_android.cpp (priority: 35)
-[ 12% 3631/29106] //system/libbase:libbase link libbase.so (priority: 35)
-[ 12% 3632/29106] //frameworks/native/libs/binder:libbinder gen aidl [arm] (priority: 35)
-[ 12% 3633/29106] //external/boringssl:libcrypto inject crypto hash [arm] (priority: 35)
-[ 12% 3634/29106] //bionic/libdl:libdl_android clang stub.c (priority: 35)
-[ 12% 3635/29106] //external/libcxx:libc++ link libc++.so (priority: 35)
-[ 12% 3636/29106] //system/apex/libs/libapexsupport:libapexsupport.ffi rustc src/lib.rs [arm] (priority: 36)
-[ 12% 3637/29106] //system/logging/liblog:liblog clang stub.c (priority: 35)
-[ 12% 3638/29106] //system/keymaster:libkeymaster_portable strip libkeymaster_portable.so (priority: 35)
-[ 12% 3639/29106] //hardware/interfaces/keymaster/3.0:android.hardware.keymaster@3.0 generate toc android.hardware.keymaster@3.0.so (priority: 34)
-[ 12% 3640/29106] //system/apex/libs/libapexsupport:libapexsupport link libapexsupport.so [arm] (priority: 35)
-[ 12% 3641/29106] //system/core/libutils:libutils link libutils.so [arm] (priority: 35)
-[ 12% 3642/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Algorithm.cpp (priority: 34)
-[ 12% 3643/29106] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/types.cpp (priority: 34)
-[ 12% 3644/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/AttestationKey.cpp (priority: 34)
-[ 12% 3645/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/BlockMode.cpp (priority: 34)
-[ 12% 3646/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/BeginResult.cpp (priority: 34)
-[ 12% 3647/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Digest.cpp (priority: 34)
-[ 12% 3648/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/EcCurve.cpp (priority: 34)
-[ 12% 3649/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/ErrorCode.cpp (priority: 34)
-[ 12% 3650/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Certificate.cpp (priority: 34)
-[ 12% 3651/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/HardwareAuthenticatorType.cpp (priority: 34)
-[ 12% 3652/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/HardwareAuthToken.cpp (priority: 34)
-[ 12% 3653/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/IKeyMintOperation.cpp (priority: 34)
-[ 12% 3654/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/IKeyMintDevice.cpp (priority: 34)
-[ 12% 3655/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyCharacteristics.cpp (priority: 34)
-[ 12% 3656/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyFormat.cpp (priority: 34)
-[ 12% 3657/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyMintHardwareInfo.cpp (priority: 34)
-[ 12% 3658/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyOrigin.cpp (priority: 34)
-[ 12% 3659/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyCreationResult.cpp (priority: 34)
-[ 12% 3660/29106] //hardware/interfaces/keymaster/4.0:android.hardware.keymaster@4.0 clang++ android/hardware/keymaster/4.0/KeymasterDeviceAll.cpp (priority: 34)
-[ 12% 3661/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyPurpose.cpp (priority: 34)
-[ 12% 3662/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/PaddingMode.cpp (priority: 34)
-[ 12% 3663/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/SecurityLevel.cpp (priority: 34)
-[ 12% 3664/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/Tag.cpp (priority: 34)
-[ 12% 3665/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/TagType.cpp (priority: 34)
-[ 12% 3666/29106] create /mnt/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-V3-ndk-source/gen/timestamp (priority: 34)
-[ 12% 3667/29106] AIDL CHECK API: /mnt/out/soong/.intermediates/hardware/interfaces/security/rkp/aidl/android.hardware.security.rkp-api/dump against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/current (priority: 34)
-[ 12% 3668/29106] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/1 files have not been modified (priority: 34)
-[ 12% 3669/29106] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 files have not been modified (priority: 34)
-[ 12% 3670/29106] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/1 (priority: 34)
-[ 12% 3671/29106] Verify hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 files have not been modified (priority: 34)
-[ 12% 3672/29106] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/2 (priority: 34)
-[ 12% 3673/29106] AIDL CHECK API: hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/current against hardware/interfaces/security/rkp/aidl/aidl_api/android.hardware.security.rkp/3 (priority: 34)
-[ 12% 3674/29106]  (priority: 34)
-[ 12% 3675/29106] //hardware/interfaces/security/secureclock/aidl:android.hardware.security.secureclock-V1-ndk generate toc android.hardware.security.secureclock-V1-ndk.so (priority: 34)
-[ 12% 3676/29106] create /mnt/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-V1-ndk-source/gen/timestamp (priority: 34)
-[ 12% 3677/29106] AIDL CHECK API: /mnt/out/soong/.intermediates/hardware/interfaces/security/sharedsecret/aidl/android.hardware.security.sharedsecret-api/dump against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current (priority: 34)
-[ 12% 3678/29106] Verify hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1 files have not been modified (priority: 34)
-[ 12% 3679/29106] AIDL CHECK API: hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/current against hardware/interfaces/security/sharedsecret/aidl/aidl_api/android.hardware.security.sharedsecret/1 (priority: 34)
-[ 12% 3680/29106]  (priority: 34)
-[ 12% 3681/29106] //external/rust/crates/clang-sys:copy_clang-sys_build_out raw genrule.sbox.textproto (priority: 34)
-[ 12% 3682/29106] //hardware/interfaces/security/keymint/aidl:android.hardware.security.keymint-V3-ndk clang++ android/hardware/security/keymint/KeyParameter.cpp (priority: 34)
+[ 20% 6066/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strtok.c (priority: 27)
+[ 20% 6067/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcslcpy.c (priority: 27)
+[ 20% 6068/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcswidth.c (priority: 27)
+[ 20% 6069/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcat.c (priority: 27)
+[ 20% 6070/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/stpncpy.c (priority: 27)
+[ 20% 6071/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strlcat.c (priority: 27)
+[ 20% 6072/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncat.c (priority: 27)
+[ 20% 6073/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strlcpy.c (priority: 27)
+[ 20% 6074/29106] //bionic/libc:libc_openbsd clang bionic/fts.c (priority: 27)
+[ 20% 6075/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncpy.c (priority: 27)
+[ 20% 6076/29106] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/memmem.c (priority: 27)
+[ 20% 6077/29106] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/strstr.c (priority: 27)
+[ 20% 6078/29106] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 27)
+[ 20% 6079/29106] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 27)
+[ 20% 6080/29106] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 27)
+[ 20% 6081/29106] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 27)
+[ 20% 6082/29106] //bionic/libc:libc_openbsd_large_stack clang++ stdio/vfwprintf.cpp (priority: 27)
+[ 20% 6083/29106] //bionic/libc:libc_openbsd_large_stack clang++ stdio/vfprintf.cpp (priority: 27)
+[ 20% 6084/29106] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 27)
+[ 20% 6085/29106] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 27)
+[ 20% 6086/29106] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 27)
+[ 20% 6087/29106] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 27)
+[ 20% 6088/29106] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 27)
+[ 20% 6089/29106] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 27)
+[ 20% 6090/29106] //system/keymaster:libcppcose_rkp generate toc libcppcose_rkp.so [arm] (priority: 27)
+[ 20% 6091/29106] //external/rust/cxx:libcxxbridge05 static link libcxxbridge05.a [linux_glibc] (priority: 27)
+[ 20% 6092/29106] //system/core/libcutils:libcutils generate toc libcutils.so (priority: 27)
+[ 20% 6093/29106] //bionic/libdl:libdl_android clang++ libdl_android.cpp (priority: 27)
+[ 20% 6094/29106] //bionic/libdl:libdl strip libdl.so (priority: 27)
+[ 20% 6095/29106] //external/e2fsprogs/lib/et:libext2_com_err link libext2_com_err.so (priority: 27)
+[ 20% 6096/29106] //external/e2fsprogs/lib/et:libext2_com_err clang error_message.c (priority: 27)
+[ 20% 6097/29106] //external/e2fsprogs/lib/et:libext2_com_err clang et_name.c (priority: 27)
+[ 20% 6098/29106] //external/e2fsprogs/lib/et:libext2_com_err clang init_et.c (priority: 27)
+[ 20% 6099/29106] //external/e2fsprogs/lib/et:libext2_com_err clang com_err.c (priority: 27)
+[ 20% 6100/29106] //external/e2fsprogs/lib/et:libext2_com_err clang com_right.c (priority: 27)
+[ 20% 6101/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c (priority: 27)
+[ 20% 6102/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c (priority: 27)
+[ 20% 6103/29106] //external/e2fsprogs/lib/uuid:libext2_uuid link libext2_uuid.so (priority: 27)
+[ 20% 6104/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c (priority: 27)
+[ 20% 6105/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c (priority: 27)
+[ 20% 6106/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c (priority: 27)
+[ 20% 6107/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c (priority: 27)
+[ 20% 6108/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c (priority: 27)
+[ 20% 6109/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c (priority: 27)
+[ 20% 6110/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c (priority: 27)
+[ 20% 6111/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c (priority: 27)
+[ 20% 6112/29106] //system/libhidl:libhidlbase generate toc libhidlbase.so [arm] (priority: 27)
+[ 21% 6113/29106] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp (priority: 27)
+[ 21% 6114/29106] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp (priority: 27)
+[ 21% 6115/29106] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp (priority: 27)
+[ 21% 6116/29106] //system/libhidl:libhidlbase clang++ base/Status.cpp (priority: 27)
+[ 21% 6117/29106] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp (priority: 27)
+[ 21% 6118/29106] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp (priority: 27)
+[ 21% 6119/29106] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp (priority: 27)
+[ 21% 6120/29106] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp (priority: 27)
+[ 21% 6121/29106] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp (priority: 27)
+[ 21% 6122/29106] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp (priority: 27)
+[ 21% 6123/29106] //system/libhidl:libhidlbase clang++ transport/Static.cpp (priority: 27)
+[ 21% 6124/29106] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp (priority: 27)
+[ 21% 6125/29106] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp (priority: 27)
