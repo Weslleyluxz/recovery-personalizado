@@ -1,80 +1,80 @@
-Sat Dec 19 13:03:08 UTC 2026
- 13:03:08 up 52 min,  0 users,  load average: 3.41, 3.57, 3.56
+Sat Dec 19 13:06:10 UTC 2026
+ 13:06:10 up 55 min,  0 users,  load average: 3.40, 3.47, 3.52
                total        used        free      shared  buff/cache   available
-Mem:           15988        5322        1137          34        9528       10285
+Mem:           15988        5036         927          34       10023       10570
 Swap:          32767         182       32585
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 182.8M  100
+/dev/zram0 partition  12G 182.3M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  128G   19G  88% /
-/dev/root       146G  128G   19G  88% /
+/dev/root       146G  128G   18G  88% /
+/dev/root       146G  128G   18G  88% /
   RSS COMMAND
-4243340 ninja
-240284 clang++.real
-101456 provjobd2564149
-100472 Runner.Worker
-95728 soong_ui
-59688 Runner.Listener
-52584 clang++.real
+4244976 ninja
+108624 soong_ui
+102688 provjobd2564149
+101744 Runner.Worker
+59900 Runner.Listener
+48632 clang++.real
+45920 clang++.real
 
-[ 51% 14964/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp (priority: 15)
-[ 51% 14965/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp (priority: 15)
-[ 51% 14966/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp (priority: 15)
-[ 51% 14967/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp (priority: 15)
-[ 51% 14968/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp (priority: 15)
-[ 51% 14969/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp (priority: 15)
-[ 51% 14970/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp (priority: 15)
-[ 51% 14971/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp (priority: 15)
-[ 51% 14972/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp (priority: 15)
-[ 51% 14973/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp (priority: 15)
-[ 51% 14974/29106] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp (priority: 15)
-[ 51% 14975/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp (priority: 15)
-[ 51% 14976/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp (priority: 15)
-[ 51% 14977/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Demangle.cpp [arm] (priority: 15)
-[ 51% 14978/29106] //system/unwinding/libunwindstack:libunwindstack clang++ AndroidUnwinder.cpp [arm] (priority: 15)
-[ 51% 14979/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ArmExidx.cpp [arm] (priority: 15)
-[ 51% 14980/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DexFiles.cpp [arm] (priority: 15)
-[ 51% 14981/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfMemory.cpp [arm] (priority: 15)
-[ 51% 14982/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfCfa.cpp [arm] (priority: 15)
-[ 51% 14983/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfEhFrameWithHdr.cpp [arm] (priority: 15)
-[ 51% 14984/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfOp.cpp [arm] (priority: 15)
-[ 51% 14985/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Elf.cpp [arm] (priority: 15)
-[ 51% 14986/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DwarfSection.cpp [arm] (priority: 15)
-[ 51% 14987/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterface.cpp [arm] (priority: 15)
-[ 51% 14988/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ElfInterfaceArm.cpp [arm] (priority: 15)
-[ 51% 14989/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Global.cpp [arm] (priority: 15)
-[ 51% 14990/29106] //system/unwinding/libunwindstack:libunwindstack clang++ JitDebug.cpp [arm] (priority: 15)
-[ 51% 14991/29106] //system/unwinding/libunwindstack:libunwindstack clang++ MapInfo.cpp [arm] (priority: 15)
-[ 51% 14992/29106] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryMte.cpp [arm] (priority: 15)
-[ 51% 14993/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Memory.cpp [arm] (priority: 15)
-[ 51% 14994/29106] //system/unwinding/libunwindstack:libunwindstack clang++ MemoryXz.cpp [arm] (priority: 15)
-[ 51% 14995/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Maps.cpp [arm] (priority: 15)
-[ 51% 14996/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Regs.cpp [arm] (priority: 15)
-[ 51% 14997/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm.cpp [arm] (priority: 15)
-[ 51% 14998/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsArm64.cpp [arm] (priority: 15)
-[ 51% 14999/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86.cpp [arm] (priority: 15)
-[ 51% 15000/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsX86_64.cpp [arm] (priority: 15)
-[ 51% 15001/29106] //system/unwinding/libunwindstack:libunwindstack clang++ RegsRiscv64.cpp [arm] (priority: 15)
-[ 51% 15002/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadEntry.cpp [arm] (priority: 15)
-[ 51% 15003/29106] //system/unwinding/libunwindstack:libunwindstack clang++ ThreadUnwinder.cpp [arm] (priority: 15)
-[ 51% 15004/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Symbols.cpp [arm] (priority: 15)
-[ 51% 15005/29106] //system/unwinding/libunwindstack:libunwindstack clang++ LogAndroid.cpp [arm] (priority: 15)
-[ 51% 15006/29106] //system/unwinding/libunwindstack:libunwindstack clang++ Unwinder.cpp [arm] (priority: 15)
-[ 51% 15007/29106] //system/core/libusbhost:libusbhost generate toc libusbhost.so (priority: 15)
-[ 51% 15008/29106] //system/unwinding/libunwindstack:libunwindstack link libunwindstack.so (priority: 15)
-[ 51% 15009/29106] //system/core/libusbhost:libusbhost link libusbhost.so [arm] (priority: 15)
-[ 51% 15010/29106] //system/unwinding/libunwindstack:libunwindstack clang++ DexFile.cpp [arm] (priority: 15)
-[ 51% 15011/29106] //system/core/libvendorsupport:libvendorsupport link libvendorsupport.so (priority: 15)
-[ 51% 15012/29106] //system/core/libutils:libutils header-abi-diff libutils.so.opt0.abidiff (priority: 15)
-[ 51% 15013/29106] //system/libvintf:libvintf clang++ Apex.cpp (priority: 15)
-[ 51% 15014/29106] //system/libvintf:libvintf clang++ parse_string.cpp (priority: 15)
-[ 51% 15015/29106] //system/libvintf:libvintf clang++ FileSystem.cpp (priority: 15)
-[ 51% 15016/29106] //system/libvintf:libvintf clang++ FQName.cpp (priority: 15)
-[ 51% 15017/29106] //system/libvintf:libvintf clang++ FqInstance.cpp (priority: 15)
-[ 51% 15018/29106] //system/libvintf:libvintf clang++ CompatibilityMatrix.cpp (priority: 15)
-[ 51% 15019/29106] //system/libvintf:libvintf clang++ HalInterface.cpp (priority: 15)
-[ 51% 15020/29106] //system/libvintf:libvintf clang++ parse_xml.cpp (priority: 15)
-[ 51% 15021/29106] //system/libvintf:libvintf clang++ KernelConfigTypedValue.cpp (priority: 15)
-[ 51% 15022/29106] //system/libvintf:libvintf clang++ RuntimeInfo.cpp (priority: 15)
-[ 51% 15023/29106] //system/libvintf:libvintf clang++ KernelInfo.cpp (priority: 15)
+[ 57% 16750/29106] //external/libcxxabi:libc++abi clang++ src/cxa_virtual.cpp (priority: 13)
+[ 57% 16751/29106] //external/libcxxabi:libc++abi clang++ src/cxa_vector.cpp (priority: 13)
+[ 57% 16752/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_exception.cpp (priority: 13)
+[ 57% 16753/29106] //external/libcxxabi:libc++abi clang++ src/fallback_malloc.cpp (priority: 13)
+[ 57% 16754/29106] //external/libcxxabi:libc++abi clang++ src/private_typeinfo.cpp (priority: 13)
+[ 57% 16755/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_typeinfo.cpp (priority: 13)
+[ 57% 16756/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_new_delete.cpp (priority: 13)
+[ 57% 16757/29106] //external/libcxxabi:libc++abi clang++ src/stdlib_stdexcept.cpp (priority: 13)
+[ 57% 16758/29106] //external/libcxx:libc++fs clang++ src/filesystem/directory_iterator.cpp (priority: 13)
+[ 57% 16759/29106] //external/libcxx:libc++fs static link libc++fs.a (priority: 13)
+[ 57% 16760/29106] //bionic/libc:libc_bionic clang++ bionic/NetdClientDispatch.cpp (priority: 13)
+[ 57% 16761/29106] //external/libcxxabi:libc++demangle clang++ src/cxa_demangle.cpp (priority: 13)
+[ 57% 16762/29106] //bionic/libc:libc_bionic clang++ bionic/__bionic_get_shell_path.cpp (priority: 13)
+[ 57% 16763/29106] //bionic/libc:libc_bionic clang++ bionic/__cmsg_nxthdr.cpp (priority: 13)
+[ 57% 16764/29106] //bionic/libc:libc_bionic clang++ bionic/__cxa_thread_atexit_impl.cpp (priority: 13)
+[ 57% 16765/29106] //bionic/libc:libc_bionic clang++ bionic/__errno.cpp (priority: 13)
+[ 57% 16766/29106] //bionic/libc:libc_bionic clang++ bionic/__gnu_basename.cpp (priority: 13)
+[ 57% 16767/29106] //bionic/libc:libc_bionic clang++ bionic/__libc_current_sigrtmax.cpp (priority: 13)
+[ 57% 16768/29106] //bionic/libc:libc_bionic clang++ bionic/__libc_current_sigrtmin.cpp (priority: 13)
+[ 57% 16769/29106] //bionic/libc:libc_bionic clang++ bionic/accept.cpp (priority: 13)
+[ 57% 16770/29106] //bionic/libc:libc_bionic clang++ bionic/abort.cpp (priority: 13)
+[ 57% 16771/29106] //bionic/libc:libc_bionic clang++ bionic/access.cpp (priority: 13)
+[ 57% 16772/29106] //bionic/libc:libc_bionic clang++ bionic/android_set_abort_message.cpp (priority: 13)
+[ 57% 16773/29106] //bionic/libc:libc_bionic clang++ bionic/android_crash_detail.cpp (priority: 13)
+[ 57% 16774/29106] //bionic/libc:libc_bionic clang++ bionic/android_unsafe_frame_pointer_chase.cpp (priority: 13)
+[ 57% 16775/29106] //bionic/libc:libc_bionic clang++ bionic/arpa_inet.cpp (priority: 13)
+[ 57% 16776/29106] //bionic/libc:libc_bionic clang++ bionic/assert.cpp (priority: 13)
+[ 57% 16777/29106] //bionic/libc:libc_bionic clang++ bionic/atexit.cpp (priority: 13)
+[ 57% 16778/29106] //bionic/libc:libc_bionic clang++ bionic/atof.cpp (priority: 13)
+[ 57% 16779/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_arc4random.cpp (priority: 13)
+[ 57% 16780/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_allocator.cpp (priority: 13)
+[ 57% 16781/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_futex.cpp (priority: 13)
+[ 57% 16782/29106] //external/libcxx:libc++fs clang++ src/filesystem/operations.cpp (priority: 13)
+[ 57% 16783/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_elf_tls.cpp (priority: 13)
+[ 57% 16784/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_netlink.cpp (priority: 13)
+[ 57% 16785/29106] //bionic/libc:libc_bionic clang++ bionic/brk.cpp (priority: 13)
+[ 57% 16786/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_time_conversions.cpp (priority: 13)
+[ 57% 16787/29106] //bionic/libc:libc_bionic clang++ bionic/bionic_systrace.cpp (priority: 13)
+[ 57% 16788/29106] //bionic/libc:libc_bionic clang++ bionic/c16rtomb.cpp (priority: 13)
+[ 57% 16789/29106] //bionic/libc:libc_bionic clang++ bionic/c32rtomb.cpp (priority: 13)
+[ 57% 16790/29106] //bionic/libc:libc_bionic clang++ bionic/chmod.cpp (priority: 13)
+[ 57% 16791/29106] //bionic/libc:libc_bionic clang++ bionic/chown.cpp (priority: 13)
+[ 57% 16792/29106] //bionic/libc:libc_bionic clang++ bionic/clearenv.cpp (priority: 13)
+[ 57% 16793/29106] //bionic/libc:libc_bionic clang++ bionic/clock.cpp (priority: 13)
+[ 57% 16794/29106] //bionic/libc:libc_bionic clang++ bionic/clock_nanosleep.cpp (priority: 13)
+[ 57% 16795/29106] //bionic/libc:libc_bionic clang++ bionic/clock_getcpuclockid.cpp (priority: 13)
+[ 57% 16796/29106] //bionic/libc:libc_bionic clang++ bionic/ctype.cpp (priority: 13)
+[ 57% 16797/29106] //bionic/libc:libc_bionic clang++ bionic/clone.cpp (priority: 13)
+[ 57% 16798/29106] //bionic/libc:libc_bionic clang++ bionic/dirent.cpp (priority: 13)
+[ 57% 16799/29106] //bionic/libc:libc_bionic clang++ bionic/dup.cpp (priority: 13)
+[ 57% 16800/29106] //bionic/libc:libc_bionic clang++ bionic/environ.cpp (priority: 13)
+[ 57% 16801/29106] //bionic/libc:libc_bionic clang++ bionic/error.cpp (priority: 13)
+[ 57% 16802/29106] //bionic/libc:libc_bionic clang++ bionic/eventfd.cpp (priority: 13)
+[ 57% 16803/29106] //bionic/libc:libc_bionic clang++ bionic/execinfo.cpp (priority: 13)
+[ 57% 16804/29106] //bionic/libc:libc_bionic clang++ bionic/exec.cpp (priority: 13)
+[ 57% 16805/29106] //bionic/libc:libc_bionic clang++ bionic/faccessat.cpp (priority: 13)
+[ 57% 16806/29106] //bionic/libc:libc_bionic clang++ bionic/exit.cpp (priority: 13)
+[ 57% 16807/29106] //bionic/libc:libc_bionic clang++ bionic/fchmod.cpp (priority: 13)
+[ 57% 16808/29106] //bionic/libc:libc_bionic clang++ bionic/fchmodat.cpp (priority: 13)
+[ 57% 16809/29106] //bionic/libc:libc_bionic clang++ bionic/fcntl.cpp (priority: 13)
