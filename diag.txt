@@ -1,80 +1,80 @@
-Sat Dec 19 12:45:00 UTC 2026
- 12:45:00 up 34 min,  0 users,  load average: 5.29, 4.38, 3.09
+Sat Dec 19 12:48:01 UTC 2026
+ 12:48:01 up 37 min,  0 users,  load average: 5.27, 4.42, 3.32
                total        used        free      shared  buff/cache   available
-Mem:           15988        5522        2108          22        8357       10097
-Swap:          32767         205       32562
+Mem:           15988        6746         374          23        8868        8872
+Swap:          32767         197       32570
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 205.6M  100
+/dev/zram0 partition  12G 197.6M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  126G   20G  87% /
 /dev/root       146G  126G   20G  87% /
   RSS COMMAND
-4234268 ninja
-412300 rustc
-152264 clang++.real
-146332 clang++.real
-100872 provjobd2564149
-61176 Runner.Worker
-57344 soong_ui
+4236272 ninja
+1100004 rustc
+679844 rustc
+239460 rustc
+119392 provjobd2564149
+68908 soong_ui
+62320 Runner.Worker
 
-[ 20% 6066/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strtok.c (priority: 27)
-[ 20% 6067/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcslcpy.c (priority: 27)
-[ 20% 6068/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/wcswidth.c (priority: 27)
-[ 20% 6069/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strcat.c (priority: 27)
-[ 20% 6070/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/stpncpy.c (priority: 27)
-[ 20% 6071/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strlcat.c (priority: 27)
-[ 20% 6072/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncat.c (priority: 27)
-[ 20% 6073/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strlcpy.c (priority: 27)
-[ 20% 6074/29106] //bionic/libc:libc_openbsd clang bionic/fts.c (priority: 27)
-[ 20% 6075/29106] //bionic/libc:libc_openbsd clang upstream-openbsd/lib/libc/string/strncpy.c (priority: 27)
-[ 20% 6076/29106] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/memmem.c (priority: 27)
-[ 20% 6077/29106] //bionic/libc:libc_openbsd_large_stack clang upstream-openbsd/lib/libc/string/strstr.c (priority: 27)
-[ 20% 6078/29106] //bionic/libc:libc_syscalls clang++ bionic/__set_errno.cpp (priority: 27)
-[ 20% 6079/29106] //bionic/libc:libc_syscalls clang syscalls-arm64.S (priority: 27)
-[ 20% 6080/29106] //bionic/libc:libc_tzcode clang tzcode/asctime.c (priority: 27)
-[ 20% 6081/29106] //bionic/libc:libc_tzcode clang tzcode/difftime.c (priority: 27)
-[ 20% 6082/29106] //bionic/libc:libc_openbsd_large_stack clang++ stdio/vfwprintf.cpp (priority: 27)
-[ 20% 6083/29106] //bionic/libc:libc_openbsd_large_stack clang++ stdio/vfprintf.cpp (priority: 27)
-[ 20% 6084/29106] //bionic/libc:libc_tzcode clang tzcode/strptime.c (priority: 27)
-[ 20% 6085/29106] //bionic/libc:libc_tzcode clang++ tzcode/bionic.cpp (priority: 27)
-[ 20% 6086/29106] //bionic/libc:libc_tzcode clang tzcode/strftime.c (priority: 27)
-[ 20% 6087/29106] //bionic/libc:libc_tzcode clang upstream-openbsd/lib/libc/locale/_def_time.c (priority: 27)
-[ 20% 6088/29106] //bionic/libc:libc_tzcode clang tzcode/localtime.c (priority: 27)
-[ 20% 6089/29106] //bionic/libc:libc_tzcode clang upstream-freebsd/lib/libc/locale/wcsftime.c (priority: 27)
-[ 20% 6090/29106] //system/keymaster:libcppcose_rkp generate toc libcppcose_rkp.so [arm] (priority: 27)
-[ 20% 6091/29106] //external/rust/cxx:libcxxbridge05 static link libcxxbridge05.a [linux_glibc] (priority: 27)
-[ 20% 6092/29106] //system/core/libcutils:libcutils generate toc libcutils.so (priority: 27)
-[ 20% 6093/29106] //bionic/libdl:libdl_android clang++ libdl_android.cpp (priority: 27)
-[ 20% 6094/29106] //bionic/libdl:libdl strip libdl.so (priority: 27)
-[ 20% 6095/29106] //external/e2fsprogs/lib/et:libext2_com_err link libext2_com_err.so (priority: 27)
-[ 20% 6096/29106] //external/e2fsprogs/lib/et:libext2_com_err clang error_message.c (priority: 27)
-[ 20% 6097/29106] //external/e2fsprogs/lib/et:libext2_com_err clang et_name.c (priority: 27)
-[ 20% 6098/29106] //external/e2fsprogs/lib/et:libext2_com_err clang init_et.c (priority: 27)
-[ 20% 6099/29106] //external/e2fsprogs/lib/et:libext2_com_err clang com_err.c (priority: 27)
-[ 20% 6100/29106] //external/e2fsprogs/lib/et:libext2_com_err clang com_right.c (priority: 27)
-[ 20% 6101/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang clear.c (priority: 27)
-[ 20% 6102/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang compare.c (priority: 27)
-[ 20% 6103/29106] //external/e2fsprogs/lib/uuid:libext2_uuid link libext2_uuid.so (priority: 27)
-[ 20% 6104/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang copy.c (priority: 27)
-[ 20% 6105/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang isnull.c (priority: 27)
-[ 20% 6106/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang gen_uuid.c (priority: 27)
-[ 20% 6107/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang pack.c (priority: 27)
-[ 20% 6108/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang parse.c (priority: 27)
-[ 20% 6109/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang unpack.c (priority: 27)
-[ 20% 6110/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang unparse.c (priority: 27)
-[ 20% 6111/29106] //external/e2fsprogs/lib/uuid:libext2_uuid clang uuid_time.c (priority: 27)
-[ 20% 6112/29106] //system/libhidl:libhidlbase generate toc libhidlbase.so [arm] (priority: 27)
-[ 21% 6113/29106] //system/libhidl:libhidlbase clang++ base/HidlInternal.cpp (priority: 27)
-[ 21% 6114/29106] //system/libhidl:libhidlbase clang++ base/HidlSupport.cpp (priority: 27)
-[ 21% 6115/29106] //system/libhidl:libhidlbase clang++ base/TaskRunner.cpp (priority: 27)
-[ 21% 6116/29106] //system/libhidl:libhidlbase clang++ base/Status.cpp (priority: 27)
-[ 21% 6117/29106] //system/libhidl:libhidlbase clang++ transport/HidlBinderSupport.cpp (priority: 27)
-[ 21% 6118/29106] //system/libhidl:libhidlbase clang++ transport/HidlLazyUtils.cpp (priority: 27)
-[ 21% 6119/29106] //system/libhidl:libhidlbase clang++ transport/HidlPassthroughSupport.cpp (priority: 27)
-[ 21% 6120/29106] //system/libhidl:libhidlbase clang++ transport/HidlTransportSupport.cpp (priority: 27)
-[ 21% 6121/29106] //system/libhidl:libhidlbase clang++ transport/HidlTransportUtils.cpp (priority: 27)
-[ 21% 6122/29106] //system/libhidl:libhidlbase clang++ transport/LegacySupport.cpp (priority: 27)
-[ 21% 6123/29106] //system/libhidl:libhidlbase clang++ transport/Static.cpp (priority: 27)
-[ 21% 6124/29106] //system/libhidl:libhidlbase clang++ transport/ServiceManagement.cpp (priority: 27)
-[ 21% 6125/29106] //system/libhidl:libhidlbase clang++ android/hidl/manager/1.0/ServiceManagerAll.cpp (priority: 27)
+[ 27% 8051/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttowardf.c (priority: 23)
+[ 27% 8052/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_rintl.c (priority: 23)
+[ 27% 8053/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquol.c (priority: 23)
+[ 27% 8054/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_roundl.c (priority: 23)
+[ 27% 8055/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnl.c (priority: 23)
+[ 27% 8056/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincosl.c (priority: 23)
+[ 27% 8057/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhl.c (priority: 23)
+[ 27% 8058/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinl.c (priority: 23)
+[ 27% 8059/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhl.c (priority: 23)
+[ 27% 8060/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanl.c (priority: 23)
+[ 27% 8061/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_truncl.c (priority: 23)
+[ 27% 8062/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/invtrig.c (priority: 23)
+[ 27% 8063/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_lgammal_r.c (priority: 23)
+[ 27% 8064/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_powl.c (priority: 23)
+[ 27% 8065/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_cosl.c (priority: 23)
+[ 27% 8066/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_sinl.c (priority: 23)
+[ 27% 8067/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_tanl.c (priority: 23)
+[ 27% 8068/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_exp2l.c (priority: 23)
+[ 27% 8069/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_erfl.c (priority: 23)
+[ 27% 8070/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_expl.c (priority: 23)
+[ 27% 8071/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_nanl.c (priority: 23)
+[ 27% 8072/29106] //external/libchrome:libmojo_jni_headers raw genrule.sbox.textproto (priority: 23)
+[ 27% 8073/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_logl.c (priority: 23)
+[ 27% 8074/29106] //system/core/libpackagelistparser:libpackagelistparser strip libpackagelistparser.so (priority: 23)
+[ 27% 8075/29106] //external/pcre:libpcre2 strip libpcre2.so (priority: 23)
+[ 27% 8076/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_serializer.cpp [linux_glibc] (priority: 23)
+[ 27% 8077/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_file.cpp [linux_glibc] (priority: 23)
+[ 27% 8078/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_builder.cpp [linux_glibc] (priority: 23)
+[ 27% 8079/29106] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full.so [linux_glibc] (priority: 23)
+[ 27% 8080/29106] //external/selinux/libsepol:libsepol static link libsepol.a [linux_glibc] (priority: 23)
+[ 27% 8081/29106] //system/keymaster:libsoft_attestation_cert link libsoft_attestation_cert.so [arm] (priority: 23)
+[ 27% 8082/29106] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp (priority: 23)
+[ 27% 8083/29106] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp (priority: 23)
+[ 27% 8084/29106] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp (priority: 23)
+[ 27% 8085/29106] //system/extras/squashfs_utils:libsquashfs_utils strip libsquashfs_utils.so (priority: 23)
+[ 27% 8086/29106] //bionic/libc:libstdc++ header-abi-dumper bionic/__cxa_guard.cpp (priority: 23)
+[ 27% 8087/29106] //bionic/libc:libstdc++ header-abi-dumper bionic/__cxa_pure_virtual.cpp (priority: 23)
+[ 27% 8088/29106] //bionic/libc:libstdc++ header-abi-dumper bionic/new.cpp (priority: 23)
+[ 27% 8089/29106] //bionic/libc:libstdc++ strip libstdc++.so (priority: 23)
+[ 27% 8090/29106] //bionic/libc:libstdc++.arm.map raw genrule.sbox.textproto (priority: 23)
+[ 27% 8091/29106] //external/zlib:libz strip libz.so [arm] (priority: 23)
+[ 27% 8092/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_serializer.cpp [linux_glibc] (priority: 23)
+[ 27% 8093/29106] //external/selinux/secilc:secilc clang secilc.c [linux_glibc] (priority: 23)
+[ 27% 8094/29106] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc (priority: 23)
+[ 27% 8095/29106] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc] (priority: 23)
+[ 27% 8096/29106] //system/tools/xsdc:xsdc javac [linux_glibc common] (priority: 23)
+[ 27% 8097/29106] host Prebuilt: liblog (/mnt/out/host/linux-x86/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so) (priority: 22)
+[ 27% 8098/29106] host Prebuilt: libz (/mnt/out/host/linux-x86/obj/SHARED_LIBRARIES/libz_intermediates/libz.so) (priority: 22)
+[ 27% 8099/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib64/liblog.so (priority: 22)
+[ 27% 8100/29106] Symlink: /mnt/out/target/product/a05s/system/lib64/libm.so (priority: 22)
+[ 27% 8101/29106] Install: /mnt/out/target/product/a05s/system/lib64/bootstrap/libm.so (priority: 22)
+[ 27% 8102/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib64/libcutils.so (priority: 22)
+[ 27% 8103/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib/libc++.so (priority: 22)
+[ 27% 8104/29106] target Prebuilt: libm.bootstrap_32 (/mnt/out/target/product/a05s/obj_arm/SHARED_LIBRARIES/libm.bootstrap_intermediates/libm.bootstrap.so) (priority: 22)
+[ 27% 8105/29106] Symlink: /mnt/out/target/product/a05s/system/lib/libc.so (priority: 22)
+[ 27% 8106/29106] Install: /mnt/out/target/product/a05s/system/lib/bootstrap/libc.so (priority: 22)
+[ 27% 8107/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/recovery/root/system/lib64/libc.so (priority: 22)
+[ 27% 8108/29106] target Prebuilt: libdl.recovery (/mnt/out/target/product/a05s/obj/SHARED_LIBRARIES/libdl.recovery_intermediates/libdl.recovery.so) (priority: 22)
+[ 27% 8109/29106] Install: /mnt/out/target/product/a05s/recovery/root/system/lib64/ld-android.so (priority: 22)
+[ 27% 8110/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib64/libcrecovery.so (priority: 22)
