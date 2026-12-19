@@ -1,80 +1,80 @@
-Sat Dec 19 12:48:01 UTC 2026
- 12:48:01 up 37 min,  0 users,  load average: 5.27, 4.42, 3.32
+Sat Dec 19 12:51:03 UTC 2026
+ 12:51:03 up 40 min,  0 users,  load average: 4.85, 4.84, 3.70
                total        used        free      shared  buff/cache   available
-Mem:           15988        6746         374          23        8868        8872
-Swap:          32767         197       32570
+Mem:           15988        4861        2841          25        8285       10754
+Swap:          32767         195       32572
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 197.6M  100
+/dev/zram0 partition  12G 195.6M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       146G  126G   20G  87% /
 /dev/root       146G  126G   20G  87% /
   RSS COMMAND
-4236272 ninja
-1100004 rustc
-679844 rustc
-239460 rustc
-119392 provjobd2564149
-68908 soong_ui
-62320 Runner.Worker
+4236640 ninja
+100508 provjobd2564149
+71936 soong_ui
+67468 Runner.Worker
+57688 Runner.Listener
+44016 multipathd
+23784 python3
 
-[ 27% 8051/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_nexttowardf.c (priority: 23)
-[ 27% 8052/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_rintl.c (priority: 23)
-[ 27% 8053/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_remquol.c (priority: 23)
-[ 27% 8054/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_roundl.c (priority: 23)
-[ 27% 8055/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_scalbnl.c (priority: 23)
-[ 27% 8056/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sincosl.c (priority: 23)
-[ 27% 8057/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/e_sinhl.c (priority: 23)
-[ 27% 8058/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_sinl.c (priority: 23)
-[ 27% 8059/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanhl.c (priority: 23)
-[ 27% 8060/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_tanl.c (priority: 23)
-[ 27% 8061/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/src/s_truncl.c (priority: 23)
-[ 27% 8062/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/invtrig.c (priority: 23)
-[ 27% 8063/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_lgammal_r.c (priority: 23)
-[ 27% 8064/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/e_powl.c (priority: 23)
-[ 27% 8065/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_cosl.c (priority: 23)
-[ 27% 8066/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_sinl.c (priority: 23)
-[ 27% 8067/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/k_tanl.c (priority: 23)
-[ 27% 8068/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_exp2l.c (priority: 23)
-[ 27% 8069/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_erfl.c (priority: 23)
-[ 27% 8070/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_expl.c (priority: 23)
-[ 27% 8071/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_nanl.c (priority: 23)
-[ 27% 8072/29106] //external/libchrome:libmojo_jni_headers raw genrule.sbox.textproto (priority: 23)
-[ 27% 8073/29106] //bionic/libm:libm clang upstream-freebsd/lib/msun/ld128/s_logl.c (priority: 23)
-[ 27% 8074/29106] //system/core/libpackagelistparser:libpackagelistparser strip libpackagelistparser.so (priority: 23)
-[ 27% 8075/29106] //external/pcre:libpcre2 strip libpcre2.so (priority: 23)
-[ 27% 8076/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_serializer.cpp [linux_glibc] (priority: 23)
-[ 27% 8077/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ property_info_file.cpp [linux_glibc] (priority: 23)
-[ 27% 8078/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_builder.cpp [linux_glibc] (priority: 23)
-[ 27% 8079/29106] //external/protobuf:libprotobuf-cpp-full link libprotobuf-cpp-full.so [linux_glibc] (priority: 23)
-[ 27% 8080/29106] //external/selinux/libsepol:libsepol static link libsepol.a [linux_glibc] (priority: 23)
-[ 27% 8081/29106] //system/keymaster:libsoft_attestation_cert link libsoft_attestation_cert.so [arm] (priority: 23)
-[ 27% 8082/29106] //external/sqlite/android:libsqlite3_android clang++ PhoneNumberUtils.cpp (priority: 23)
-[ 27% 8083/29106] //external/sqlite/android:libsqlite3_android clang++ OldPhoneNumberUtils.cpp (priority: 23)
-[ 27% 8084/29106] //external/sqlite/android:libsqlite3_android clang++ sqlite3_android.cpp (priority: 23)
-[ 27% 8085/29106] //system/extras/squashfs_utils:libsquashfs_utils strip libsquashfs_utils.so (priority: 23)
-[ 27% 8086/29106] //bionic/libc:libstdc++ header-abi-dumper bionic/__cxa_guard.cpp (priority: 23)
-[ 27% 8087/29106] //bionic/libc:libstdc++ header-abi-dumper bionic/__cxa_pure_virtual.cpp (priority: 23)
-[ 27% 8088/29106] //bionic/libc:libstdc++ header-abi-dumper bionic/new.cpp (priority: 23)
-[ 27% 8089/29106] //bionic/libc:libstdc++ strip libstdc++.so (priority: 23)
-[ 27% 8090/29106] //bionic/libc:libstdc++.arm.map raw genrule.sbox.textproto (priority: 23)
-[ 27% 8091/29106] //external/zlib:libz strip libz.so [arm] (priority: 23)
-[ 27% 8092/29106] //system/core/property_service/libpropertyinfoserializer:libpropertyinfoserializer clang++ trie_serializer.cpp [linux_glibc] (priority: 23)
-[ 27% 8093/29106] //external/selinux/secilc:secilc clang secilc.c [linux_glibc] (priority: 23)
-[ 27% 8094/29106] //system/server_configurable_flags/libflags:server_configurable_flags clang++ server_configurable_flags.cc (priority: 23)
-[ 27% 8095/29106] //system/sepolicy/tools:version_policy clang version_policy.c [linux_glibc] (priority: 23)
-[ 27% 8096/29106] //system/tools/xsdc:xsdc javac [linux_glibc common] (priority: 23)
-[ 27% 8097/29106] host Prebuilt: liblog (/mnt/out/host/linux-x86/obj/SHARED_LIBRARIES/liblog_intermediates/liblog.so) (priority: 22)
-[ 27% 8098/29106] host Prebuilt: libz (/mnt/out/host/linux-x86/obj/SHARED_LIBRARIES/libz_intermediates/libz.so) (priority: 22)
-[ 27% 8099/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib64/liblog.so (priority: 22)
-[ 27% 8100/29106] Symlink: /mnt/out/target/product/a05s/system/lib64/libm.so (priority: 22)
-[ 27% 8101/29106] Install: /mnt/out/target/product/a05s/system/lib64/bootstrap/libm.so (priority: 22)
-[ 27% 8102/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib64/libcutils.so (priority: 22)
-[ 27% 8103/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib/libc++.so (priority: 22)
-[ 27% 8104/29106] target Prebuilt: libm.bootstrap_32 (/mnt/out/target/product/a05s/obj_arm/SHARED_LIBRARIES/libm.bootstrap_intermediates/libm.bootstrap.so) (priority: 22)
-[ 27% 8105/29106] Symlink: /mnt/out/target/product/a05s/system/lib/libc.so (priority: 22)
-[ 27% 8106/29106] Install: /mnt/out/target/product/a05s/system/lib/bootstrap/libc.so (priority: 22)
-[ 27% 8107/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/recovery/root/system/lib64/libc.so (priority: 22)
-[ 27% 8108/29106] target Prebuilt: libdl.recovery (/mnt/out/target/product/a05s/obj/SHARED_LIBRARIES/libdl.recovery_intermediates/libdl.recovery.so) (priority: 22)
-[ 27% 8109/29106] Install: /mnt/out/target/product/a05s/recovery/root/system/lib64/ld-android.so (priority: 22)
-[ 27% 8110/29106] Copy symbols with mapping: /mnt/out/target/product/a05s/symbols/system/lib64/libcrecovery.so (priority: 22)
+[ 32% 9384/29106] //hardware/interfaces/wifi/common/aidl:android.hardware.wifi.common_interface export types for android.hardware.wifi.common/1 (priority: 20)
+[ 32% 9385/29106] HIDL c++-sources: hardware/interfaces/weaver/1.0/types.hal hardware/interfaces/weaver/1.0/IWeaver.hal hardware/interfaces/current.txt => '/mnt/out/soong/.intermediates/hardware/interfaces/weaver/1.0/android.hardware.weaver@1.0_genc++/gen/android/hardware/weaver/1.0/WeaverAll.cpp' (priority: 20)
+[ 32% 9386/29106] HIDL c++-headers: hardware/interfaces/weaver/1.0/types.hal hardware/interfaces/weaver/1.0/IWeaver.hal hardware/interfaces/current.txt => '/mnt/out/soong/.intermediates/hardware/interfaces/weaver/1.0/android.hardware.weaver@1.0_genc++_headers/gen/android/hardware/weaver/1.0/IWeaver.h' (priority: 20)
+[ 32% 9387/29106] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.1::IHostapd => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.1/android.hardware.wifi.hostapd@1.1-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9388/29106] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.0::IHostapd => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.0/android.hardware.wifi.hostapd@1.0-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9389/29106] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.1::IHostapdCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.1/android.hardware.wifi.hostapd@1.1-inheritance-hierarchy/gen/IHostapdCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9390/29106] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.2::IHostapd => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.2/android.hardware.wifi.hostapd@1.2-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9391/29106] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.3::IHostapd => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.3/android.hardware.wifi.hostapd@1.3-inheritance-hierarchy/gen/IHostapd_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9392/29106] HIDL inheritance hierarchy: android.hardware.wifi.hostapd@1.3::IHostapdCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/hostapd/1.3/android.hardware.wifi.hostapd@1.3-inheritance-hierarchy/gen/IHostapdCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9393/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicant => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9394/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9395/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9396/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9397/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9398/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9399/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9400/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9401/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantP2pNetworkCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantP2pNetworkCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9402/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9403/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9404/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.0::ISupplicantStaNetworkCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.0/android.hardware.wifi.supplicant@1.0-inheritance-hierarchy/gen/ISupplicantStaNetworkCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9405/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicant => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9406/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9407/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9408/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.1::ISupplicantStaNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.1/android.hardware.wifi.supplicant@1.1-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9409/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicant => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9410/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantP2pIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantP2pIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9411/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantStaIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9412/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantStaNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9413/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.2::ISupplicantStaIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.2/android.hardware.wifi.supplicant@1.2-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9414/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicant => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9415/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicantStaIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9416/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicantStaIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9417/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicant => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicant_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9418/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.3::ISupplicantStaNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.3/android.hardware.wifi.supplicant@1.3-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9419/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantP2pIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantP2pIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9420/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantP2pIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantP2pIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9421/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9422/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaNetwork => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaNetwork_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9423/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaNetworkCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaNetworkCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9424/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifi => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9425/29106] HIDL inheritance hierarchy: android.hardware.wifi.supplicant@1.4::ISupplicantStaIfaceCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/supplicant/1.4/android.hardware.wifi.supplicant@1.4-inheritance-hierarchy/gen/ISupplicantStaIfaceCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9426/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiApIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiApIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9427/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiChip => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9428/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiChipEventCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiChipEventCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9429/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiEventCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiEventCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9430/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9431/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiNanIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiNanIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9432/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiNanIfaceEventCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiNanIfaceEventCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9433/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiRttController => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiRttController_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9434/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiP2pIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiP2pIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9435/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiRttControllerEventCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiRttControllerEventCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9436/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiStaIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiStaIface_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9437/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.0::IWifiStaIfaceEventCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.0/android.hardware.wifi@1.0-inheritance-hierarchy/gen/IWifiStaIfaceEventCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9438/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.1::IWifi => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.1/android.hardware.wifi@1.1-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9439/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.1::IWifiChip => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.1/android.hardware.wifi@1.1-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9440/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifi => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifi_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9441/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiChip => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiChip_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9442/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiChipEventCallback => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiChipEventCallback_inheritance_hierarchy.json' (priority: 20)
+[ 32% 9443/29106] HIDL inheritance hierarchy: android.hardware.wifi@1.2::IWifiNanIface => '/mnt/out/soong/.intermediates/hardware/interfaces/wifi/1.2/android.hardware.wifi@1.2-inheritance-hierarchy/gen/IWifiNanIface_inheritance_hierarchy.json' (priority: 20)
