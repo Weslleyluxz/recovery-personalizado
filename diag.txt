@@ -1,80 +1,80 @@
-Sat Dec 19 12:35:55 UTC 2026
- 12:35:55 up 25 min,  0 users,  load average: 2.76, 2.65, 1.96
+Sat Dec 19 12:38:57 UTC 2026
+ 12:38:57 up 28 min,  0 users,  load average: 3.92, 3.14, 2.27
                total        used        free      shared  buff/cache   available
-Mem:           15988        5639        3896          14        6452        9987
-Swap:          32767         231       32536
+Mem:           15988        5798        3180          16        7009        9827
+Swap:          32767         219       32548
 NAME       TYPE      SIZE   USED PRIO
-/dev/zram0 partition  12G 231.8M  100
+/dev/zram0 partition  12G 219.6M  100
 /swapfile2 file       20G     0B   10
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       146G  124G   22G  86% /
-/dev/root       146G  124G   22G  86% /
+/dev/root       146G  125G   21G  86% /
+/dev/root       146G  125G   21G  86% /
   RSS COMMAND
-4229316 ninja
-610804 rustc
-104392 clang++.real
-99268 provjobd2564149
-87760 clang++.real
+4229996 ninja
+799176 rustc
+100284 provjobd2564149
+52848 Runner.Worker
+46556 clang.real
 44016 multipathd
-42504 Runner.Worker
+43164 Runner.Listener
 
-[  4% 1402/29106] //prebuilts/rust:libcfg_if.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/cfg-if/src/lib.rs (priority: 55)
-[  4% 1403/29106] //external/rust/crates/tempfile:libtempfile rustc src/lib.rs [linux_glibc] (priority: 55)
-[  4% 1404/29106] //prebuilts/rust:liblibc.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/vendor/libc/src/lib.rs (priority: 55)
-[  4% 1405/29106] //external/rust/crates/which:libwhich rustc src/lib.rs [linux_glibc] (priority: 55)
-[  4% 1406/29106] //system/logging/liblog:liblog link liblog.so (priority: 54)
-[  4% 1407/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/any_lite.cc [linux_glibc] (priority: 54)
-[  4% 1408/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/arena.cc [linux_glibc] (priority: 54)
-[  4% 1409/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/arenastring.cc [linux_glibc] (priority: 54)
-[  4% 1410/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/arenaz_sampler.cc [linux_glibc] (priority: 54)
-[  4% 1411/29106] //prebuilts/rust:liballoc.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/alloc/src/lib.rs (priority: 54)
-[  4% 1412/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/generated_enum_util.cc [linux_glibc] (priority: 54)
-[  4% 1413/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/extension_set.cc [linux_glibc] (priority: 54)
-[  4% 1414/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/generated_message_util.cc [linux_glibc] (priority: 54)
-[  4% 1415/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/implicit_weak_message.cc [linux_glibc] (priority: 54)
-[  4% 1416/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/generated_message_tctable_lite.cc [linux_glibc] (priority: 54)
-[  4% 1417/29106] //external/rust/crates/syn:libsyn rustc src/lib.rs [linux_glibc] (priority: 60)
-[  4% 1418/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/inlined_string_field.cc [linux_glibc] (priority: 54)
-[  4% 1419/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/io/coded_stream.cc [linux_glibc] (priority: 54)
-[  4% 1420/29106] //external/rust/crates/zerocopy-derive:libzerocopy_derive rustc src/lib.rs [linux_glibc] (priority: 59)
-[  4% 1421/29106] //external/rust/crates/zerocopy:libzerocopy rustc src/lib.rs [linux_glibc] (priority: 58)
-[  4% 1422/29106] //external/rust/crates/ahash:libahash rustc src/lib.rs [linux_glibc] (priority: 57)
-[  4% 1423/29106] //external/rust/crates/thiserror-impl:libthiserror_impl rustc src/lib.rs [linux_glibc] (priority: 58)
-[  4% 1424/29106] //external/rust/crates/thiserror:libthiserror rustc src/lib.rs [linux_glibc] (priority: 57)
-[  4% 1425/29106] //external/rust/crates/hashbrown:libhashbrown rustc src/lib.rs [linux_glibc] (priority: 56)
-[  4% 1426/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/io/io_win32.cc [linux_glibc] (priority: 54)
-[  4% 1427/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/io/strtod.cc [linux_glibc] (priority: 54)
-[  4% 1428/29106] //external/rust/crates/protobuf-support:libprotobuf_support rustc src/lib.rs [linux_glibc] (priority: 56)
-[  4% 1429/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/io/zero_copy_stream.cc [linux_glibc] (priority: 54)
-[  4% 1430/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/io/zero_copy_stream_impl.cc [linux_glibc] (priority: 54)
-[  4% 1431/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/io/zero_copy_stream_impl_lite.cc [linux_glibc] (priority: 54)
-[  4% 1432/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/map.cc [linux_glibc] (priority: 54)
-[  4% 1433/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/message_lite.cc [linux_glibc] (priority: 54)
-[  4% 1434/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/parse_context.cc [linux_glibc] (priority: 54)
-[  4% 1435/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/repeated_field.cc [linux_glibc] (priority: 54)
-[  4% 1436/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/repeated_ptr_field.cc [linux_glibc] (priority: 54)
-[  4% 1437/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/bytestream.cc [linux_glibc] (priority: 54)
-[  4% 1438/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/common.cc [linux_glibc] (priority: 54)
-[  4% 1439/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/int128.cc [linux_glibc] (priority: 54)
-[  4% 1440/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/statusor.cc [linux_glibc] (priority: 54)
-[  4% 1441/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/status.cc [linux_glibc] (priority: 54)
-[  4% 1442/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/stringpiece.cc [linux_glibc] (priority: 54)
-[  4% 1443/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/stringprintf.cc [linux_glibc] (priority: 54)
-[  4% 1444/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/structurally_valid.cc [linux_glibc] (priority: 54)
-[  4% 1445/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/time.cc [linux_glibc] (priority: 54)
-[  4% 1446/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/stubs/strutil.cc [linux_glibc] (priority: 54)
-[  4% 1447/29106] //external/rust/crates/serde_derive:libserde_derive rustc src/lib.rs [linux_glibc] (priority: 58)
-[  4% 1448/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/any.cc [linux_glibc] (priority: 54)
-[  4% 1449/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/wire_format_lite.cc [linux_glibc] (priority: 54)
-[  4% 1450/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/any.pb.cc [linux_glibc] (priority: 54)
-[  4% 1451/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/importer.cc [linux_glibc] (priority: 54)
-[  4% 1452/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/api.pb.cc [linux_glibc] (priority: 54)
-[  4% 1453/29106] //external/rust/crates/serde:libserde rustc src/lib.rs [linux_glibc] (priority: 57)
-[  4% 1454/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/compiler/parser.cc [linux_glibc] (priority: 54)
-[  4% 1455/29106] //external/rust/crates/bytes:libbytes rustc src/lib.rs [linux_glibc] (priority: 56)
-[  5% 1456/29106] //external/rust/crates/indexmap:libindexmap rustc src/lib.rs [linux_glibc] (priority: 55)
-[  5% 1457/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/descriptor.pb.cc [linux_glibc] (priority: 54)
-[  5% 1458/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/descriptor.cc [linux_glibc] (priority: 54)
-[  5% 1459/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/duration.pb.cc [linux_glibc] (priority: 54)
-[  5% 1460/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/dynamic_message.cc [linux_glibc] (priority: 54)
-[  5% 1461/29106] //external/protobuf:libprotoc clang++ src/google/protobuf/descriptor_database.cc [linux_glibc] (priority: 54)
+[  7% 2228/29106] //external/boringssl:libcrypto clang src/crypto/trust_token/trust_token.c (priority: 47)
+[  7% 2229/29106] //external/boringssl:libcrypto clang src/crypto/trust_token/voprf.c (priority: 47)
+[  7% 2230/29106] //external/boringssl:libcrypto clang src/crypto/x509/a_digest.c (priority: 47)
+[  7% 2231/29106] //external/boringssl:libcrypto clang src/crypto/x509/a_sign.c (priority: 47)
+[  7% 2232/29106] //external/boringssl:libcrypto clang src/crypto/x509/a_verify.c (priority: 47)
+[  7% 2233/29106] //external/boringssl:libcrypto clang src/crypto/x509/algorithm.c (priority: 47)
+[  7% 2234/29106] //external/boringssl:libcrypto clang src/crypto/x509/asn1_gen.c (priority: 47)
+[  7% 2235/29106] //external/boringssl:libcrypto clang src/crypto/x509/by_dir.c (priority: 47)
+[  7% 2236/29106] //prebuilts/rust:libcore.rust_sysroot rustc linux-x86/1.75.0/src/stdlibs/library/core/src/lib.rs [arm] (priority: 47)
+[  7% 2237/29106] //external/boringssl:libcrypto clang src/crypto/x509/i2d_pr.c (priority: 47)
+[  7% 2238/29106] //external/boringssl:libcrypto clang src/crypto/x509/by_file.c (priority: 47)
+[  7% 2239/29106] //external/boringssl:libcrypto clang src/crypto/x509/name_print.c (priority: 47)
+[  7% 2240/29106] //external/boringssl:libcrypto clang src/crypto/x509/rsa_pss.c (priority: 47)
+[  7% 2241/29106] //external/boringssl:libcrypto clang src/crypto/x509/policy.c (priority: 47)
+[  7% 2242/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_crl.c (priority: 47)
+[  7% 2243/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_x509.c (priority: 47)
+[  7% 2244/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_req.c (priority: 47)
+[  7% 2245/29106] //external/boringssl:libcrypto clang src/crypto/x509/t_x509a.c (priority: 47)
+[  7% 2246/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_akey.c (priority: 47)
+[  7% 2247/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_alt.c (priority: 47)
+[  7% 2248/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_akeya.c (priority: 47)
+[  7% 2249/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_bcons.c (priority: 47)
+[  7% 2250/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_bitst.c (priority: 47)
+[  7% 2251/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_conf.c (priority: 47)
+[  7% 2252/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_cpols.c (priority: 47)
+[  7% 2253/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_enum.c (priority: 47)
+[  7% 2254/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_crld.c (priority: 47)
+[  7% 2255/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_genn.c (priority: 47)
+[  7% 2256/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_extku.c (priority: 47)
+[  7% 2257/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_ia5.c (priority: 47)
+[  7% 2258/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_info.c (priority: 47)
+[  7% 2259/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_int.c (priority: 47)
+[  7% 2260/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_lib.c (priority: 47)
+[  7% 2261/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_ocsp.c (priority: 47)
+[  7% 2262/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_ncons.c (priority: 47)
+[  7% 2263/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_pcons.c (priority: 47)
+[  7% 2264/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_pmaps.c (priority: 47)
+[  7% 2265/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_prn.c (priority: 47)
+[  7% 2266/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_skey.c (priority: 47)
+[  7% 2267/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_purp.c (priority: 47)
+[  7% 2268/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509.c (priority: 47)
+[  7% 2269/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_att.c (priority: 47)
+[  7% 2270/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_cmp.c (priority: 47)
+[  7% 2271/29106] //external/boringssl:libcrypto clang src/crypto/x509/v3_utl.c (priority: 47)
+[  7% 2272/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_def.c (priority: 47)
+[  7% 2273/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_d2.c (priority: 47)
+[  7% 2274/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_ext.c (priority: 47)
+[  7% 2275/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_obj.c (priority: 47)
+[  7% 2276/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_lu.c (priority: 47)
+[  7% 2277/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_set.c (priority: 47)
+[  7% 2278/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_req.c (priority: 47)
+[  7% 2279/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_txt.c (priority: 47)
+[  7% 2280/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_trs.c (priority: 47)
+[  7% 2281/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_v3.c (priority: 47)
+[  7% 2282/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_vpm.c (priority: 47)
+[  7% 2283/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509_vfy.c (priority: 47)
+[  7% 2284/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509cset.c (priority: 47)
+[  7% 2285/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509name.c (priority: 47)
+[  7% 2286/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509rset.c (priority: 47)
+[  7% 2287/29106] //external/boringssl:libcrypto clang src/crypto/x509/x509spki.c (priority: 47)
